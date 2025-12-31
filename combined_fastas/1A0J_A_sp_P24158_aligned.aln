@@ -1,0 +1,22 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+1A0J_1|Chains              ---------------------------IVGGYECRKNSASYQASL----QSGYHFCGGSL
+sp|P24158|PRTN3_HUMAN      MAHRPPSPALASVLLALLLSGAARAAEIVGGHEAQPHSRPYMASLQMRGNPGSHFCGGTL
+                                                      ****:*.: :*  * ***    : * *****:*
+
+1A0J_1|Chains              ISSTWVVSAAHCYKSR----IQVRLGEHNIAVNEGTEQFIDSVKVIMHPSYNSRNLDNDI
+sp|P24158|PRTN3_HUMAN      IHPSFVLTAAHCLRDIPQRLVNVVLGAHNVRTQEPTQQHFSVAQ-VFLNNYDAENKLNDV
+                           *  ::*::**** :.     ::* ** **: .:* *:*.:. .: ::  .*::.*  **:
+
+1A0J_1|Chains              MLIKLSKPASLNSYVSTVALPSSC--ASSGTRCLVSGWGNLSGSSSNYPDTLRCLDLPIL
+sp|P24158|PRTN3_HUMAN      LLIQLSSPANLSASVATVQLPQQDQPVPHGTQCLAMGWGRVGAHDPPA-QVLQELNVTVV
+                           :**:**.**.*.: *:** **..   .  **:**. ***.:.. .    :.*: *:: ::
+
+1A0J_1|Chains              SSSSCNSAYPGQITSNMFCAGFMEGGKDSCQGDSGGPVVCNGQLQGVVSW-GYGCAQRNK
+sp|P24158|PRTN3_HUMAN      TF-FC--------RPHNICTFVPRRKAGICFGDSGGPLICDGIIQGIDSFVIWGCATRLF
+                           :   *          : :*: . .   . * ******::*:* :**: *:  :*** *  
+
+1A0J_1|Chains              PGVYTKVCNYRSWISSTMSSN------
+sp|P24158|PRTN3_HUMAN      PDFFTRVALYVDWIRSTLRRVEAKGRP
+                           *..:*:*. * .** **:         

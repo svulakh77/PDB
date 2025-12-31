@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|O75191|XYLB_HUMAN Xylulose kinase OS=Homo sapiens OX=9606 GN=XYLB PE=1 SV=3</BlastOutput_query-def>
+  <BlastOutput_query-len>536</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|O75191|XYLB_HUMAN Xylulose kinase OS=Homo sapiens OX=9606 GN=XYLB PE=1 SV=3</Iteration_query-def>
+  <Iteration_query-len>536</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|4BC5|A</Hit_id>
+  <Hit_def>Chain A, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC5|B Chain B, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC5|C Chain C, XYLULOSE KINASE [Homo sapiens]</Hit_def>
+  <Hit_accession>4BC5_A</Hit_accession>
+  <Hit_len>538</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1116.29</Hsp_bit-score>
+      <Hsp_score>2886</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>536</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>538</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>536</Hsp_identity>
+      <Hsp_positive>536</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>536</Hsp_align-len>
+      <Hsp_qseq>MAEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGDIAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_qseq>
+      <Hsp_hseq>MAEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGDIAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_hseq>
+      <Hsp_midline>MAEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGDIAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|4BC2|A</Hit_id>
+  <Hit_def>Chain A, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC2|B Chain B, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC2|C Chain C, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC3|A Chain A, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC3|B Chain B, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC3|C Chain C, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC4|A Chain A, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC4|B Chain B, XYLULOSE KINASE [Homo sapiens] &gt;pdb|4BC4|C Chain C, XYLULOSE KINASE [Homo sapiens]</Hit_def>
+  <Hit_accession>4BC2_A</Hit_accession>
+  <Hit_len>538</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>1081.24</Hsp_bit-score>
+      <Hsp_score>2795</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>536</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>538</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>523</Hsp_identity>
+      <Hsp_positive>523</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>535</Hsp_align-len>
+      <Hsp_qseq>AEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGDIAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_qseq>
+      <Hsp_hseq>AEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLXWVQALDIILEKXKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWXDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGXNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGXRLEEGDIAVSLGTSDTLFLWLQEPXPALEGHIFCNPVDSQHYXALLCFKNGSLXREKIRNESVSRSWSDFSKALQSTEXGNGGNLGFYFDVXEITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQFXAKRIHAEGLGYRVXSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_hseq>
+      <Hsp_midline>AEHAPRRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVL WVQALDIILEK KASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVW DSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSG NLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAG RLEEGDIAVSLGTSDTLFLWLQEP PALEGHIFCNPVDSQHY ALLCFKNGSL REKIRNESVSRSWSDFSKALQSTE GNGGNLGFYFDV EITPEIIGRHRFNTENHKVAAFPGDVEVRALIEGQF AKRIHAEGLGYRV SKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQRILSQTRGPPE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|5VM1|A</Hit_id>
+  <Hit_def>Chain A, Xylulokinase [Brucella ovis ATCC 25840] &gt;pdb|5VM1|B Chain B, Xylulokinase [Brucella ovis ATCC 25840] &gt;pdb|5VM1|C Chain C, Xylulokinase [Brucella ovis ATCC 25840] &gt;pdb|5VM1|D Chain D, Xylulokinase [Brucella ovis ATCC 25840]</Hit_def>
+  <Hit_accession>5VM1_A</Hit_accession>
+  <Hit_len>491</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>68.9366</Hsp_bit-score>
+      <Hsp_score>167</Hsp_score>
+      <Hsp_evalue>9.1452e-12</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>526</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>479</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>115</Hsp_identity>
+      <Hsp_positive>194</Hsp_positive>
+      <Hsp_gaps>61</Hsp_gaps>
+      <Hsp_align-len>523</Hsp_align-len>
+      <Hsp_qseq>LGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASG-FDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGACAPHLEEKLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGM-RLEEGDIAVSLGTSDTLFL--WLQEPMPALEGHIFCNPV-DSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITP--EIIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLAPNPRLAATPSPGASQVYEALLPQYAKLEQR</Hsp_qseq>
+      <Hsp_hseq>LGLDLGTSGVKALLIDEAQNPVGAAHGELDVSRPH-----------PGWSEQDPA-QWIKACRTAIEALRAAHPKEFSAITGIGLSGQMHGA-----------TLLDAEDRV---------LRPCILWNDTRSYREAAELDAD----PAFRAITGNIVFPGFTAPKLVWVARNEADIFARIRKVLLPKDYLRLWLTGEYIS-DMSDSAGTSWLDTGARRWSAELLAKTGLG-EGQMPQLVEGSEAAGCLRAELAAEWSLTASVIVAGGAGDNAASACGMGTVKPGHAFVSLGTSGVLFAANGAYQPKPESAVHAFCHALPRTWHQMGVILSAASAL---EWYSKIVGATPQSLDRELGETLKAPGSVTFLPYLSGERTPYNDAKIRGSFCGLEHEADR---SALTQAVLEGVAFAIRDNLLALQSAGTEITSLTAVGGGSRSTYWLKAIATALNVPIALPEEGDFGAAFGAARLGLIAATGAD-PFT----ICTPPQTARTIEP-----EQALLSAYDEAYQR</Hsp_hseq>
+      <Hsp_midline>LG D  T  VK + +D   N         D   P             G +   P   W++A    +E ++A+   +FS +  +  +GQ HG+           T L  + R+         +  C +W D+ +  +  +L+A      A   +TG+  +  FT  ++  + +   + ++   ++ L   +      G Y   D SD +G + L    + WS   L       E ++   V      G + +     +       V    GDN AS  GM  ++ G   VSLGTS  LF      +P P    H FC+ +  + H M ++     +L   +  ++ V  +     + L  T    G      +   E TP  +   R  F    H+          +A++EG   A R +   L       T + A GG S +   L+ +A   + P+ + +  +      A R     A G D PF+    +   P+ A T  P      +ALL  Y +  QR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|3I8B|A</Hit_id>
+  <Hit_def>Chain A, Xylulose kinase [Bifidobacterium adolescentis ATCC 15703]</Hit_def>
+  <Hit_accession>3I8B_A</Hit_accession>
+  <Hit_len>515</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>68.9366</Hsp_bit-score>
+      <Hsp_score>167</Hsp_score>
+      <Hsp_evalue>1.12958e-11</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>488</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>480</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>130</Hsp_identity>
+      <Hsp_positive>185</Hsp_positive>
+      <Hsp_gaps>99</Hsp_gaps>
+      <Hsp_align-len>529</Hsp_align-len>
+      <Hsp_qseq>RRCCLGWDFSTQQVKVVAVDAELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFSQVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVG---------------GAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPI-------------DYSDGSGMNLLQIQDKVWS--------QACLGACAP--HLEEKLSPPVPSCSVVGAISSY-YVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGDIAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNESVSRSWSDFSK-ALQSTEMGNGGNLGFYFDVMEITPE-------IIGRHRFNTENHKVAAFPGDVEVRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVP</Hsp_qseq>
+      <Hsp_hseq>RTLVAGVDTSTQSCKVRVTDAETG----ELVRF-----------GQAKHPNGTSVDPS--YWWSAFQEAAEQ--AGGLD--DVSALAVGGQQHGXVI-----------------LDNQGN---VIRDAXLWNDTSSAPQAAALIEKLGAAPAQDGEPEDPIARGKQRWVKAVGSSPVASYTLTKVAWVAENEPENVKKIAAICLPHDWL-SWRIAGYGPVAEGEDAHLEALFTDRSDASGTIYYDAASNEYRRDLIAXVLEAAEGAKAAQSHAEAIVLPTVLGPRDAAPVKADPAIAGKNVEGGCLLAPGGGDNAXASLGLGXAVGDVSISLGTSGVAAAISENPTYDLTGAVSGFADCTGHYLPLACTINGSRILDAGR-AALGVDYDELAKLAFASKPGANGITLVPYFD-GERTPNRPNATATFSGXTLANTTRENLA--------RAFVEGLLCSQRDCLELIRSLGASITRILLIGGGAKSEAIRTLAPSILGXDVTRPATDEYVAIGAARQAAWVLSGETEPP</Hsp_hseq>
+      <Hsp_midline>R    G D STQ  KV   DAE      E V F           G   H +G +V      W  A     E+  A G D   V AL+  GQQHG +                  L  Q      I D  +W D+S+  Q   L   +G               G Q      GS     +T  ++A + +  PE       I L   +  S  +  Y P+             D SD SG          +         +A  GA A   H E  + P V        + +   +       GC +    GDN  +  G+    GD+++SLGTS       + P   L G +      + HY+ L C  NGS + +  R  ++   + + +K A  S    NG  L  YFD  E TP          G    NT    +A        RA +EG   ++R   E +     S T+IL  GG + +  I  +   +    V    T     +G+A +A   L+G T+ P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|3GBT|A</Hit_id>
+  <Hit_def>Chain A, Gluconate kinase [Lactobacillus acidophilus NCFM] &gt;pdb|3LL3|A Chain A, Gluconate kinase [Lactobacillus acidophilus] &gt;pdb|3LL3|B Chain B, Gluconate kinase [Lactobacillus acidophilus]</Hit_def>
+  <Hit_accession>3GBT_A</Hit_accession>
+  <Hit_len>504</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>65.855</Hsp_bit-score>
+      <Hsp_score>159</Hsp_score>
+      <Hsp_evalue>9.55611e-11</Hsp_evalue>
+      <Hsp_query-from>212</Hsp_query-from>
+      <Hsp_query-to>527</Hsp_query-to>
+      <Hsp_hit-from>172</Hsp_hit-from>
+      <Hsp_hit-to>485</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>77</Hsp_identity>
+      <Hsp_positive>128</Hsp_positive>
+      <Hsp_gaps>40</Hsp_gaps>
+      <Hsp_align-len>335</Hsp_align-len>
+      <Hsp_qseq>DYSDGSGMNLLQIQDKVWSQACLGACAPHLEE--KLSPPVPSCSVVGAISSYYVQRYGFPPGCKVVAFTGDNPASLAGMRLEEGD-IAVSLGTSDTLFLWLQEPMPALEGHIFCNPVDSQHYMALLCFKNGSLMREKIRNE--SVSRSWSDFSKALQSTEMGNGGNLGFYFDVMEITPEIIGRHRFNTENHKVAAFPGDVE-------VRALIEGQFMAKRIHAEGLGYRVMSKTKILATGGASHNREILQVLADVFDAPVYVIDTANSACVGSAYRAFHGLAGGTDVPFSEVVKLA-------PNPRLAATPSPGASQVYEALLPQYAKLEQRI</Hsp_qseq>
+      <Hsp_hseq>DTTXAAGTGILNLKTLTWDQELLDILKIKKEQLPKIAQP---TKVIFPIKTEYVKKLGIDSDTKIILGASDGYLSTIGVNAIDSDHCALNVGTSGAIRTIVDQPKIDPSASYFCYPADKTHYLLGGPVNNGGIVFNWARQTLFDADETPQDFLDVAQTAPAGSR-NLIFL-------PYLGGERAPIWDANARGSFVGLTRXHQKPEXARAVIEGIIFNLYDAASNLIKNTKKPVAINATGGFLKSDFVRQLCANIFNVPIVTXKEQQSGTLAAXFLARQAL--GLNQDLSEIGQFAQADKVYFPNPKEAAT--------YQKLFPLYCEIRNAL</Hsp_hseq>
+      <Hsp_midline>D +  +G  +L ++   W Q  L       E+  K++ P     V+  I + YV++ G     K++    D   S  G+   + D  A+++GTS  +   + +P        FC P D  HY+      NG ++    R        +  DF    Q+   G+  NL F        P + G      + +   +F G           RA+IEG        A  L         I ATGG   +  + Q+ A++F+ P+       S  + + + A   L  G +   SE+ + A       PNP+ AAT        Y+ L P Y ++   +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>pdb|2ITM|A</Hit_id>
+  <Hit_def>Chain A, Xylulose kinase [Escherichia coli] &gt;pdb|2ITM|B Chain B, Xylulose kinase [Escherichia coli] &gt;pdb|2NLX|A Chain A, Xylulose kinase [Escherichia coli] &gt;pdb|2NLX|B Chain B, Xylulose kinase [Escherichia coli]</Hit_def>
+  <Hit_accession>2ITM_A</Hit_accession>
+  <Hit_len>484</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>4.46838e-05</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>237</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>192</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>58</Hsp_identity>
+      <Hsp_positive>88</Hsp_positive>
+      <Hsp_gaps>45</Hsp_gaps>
+      <Hsp_align-len>231</Hsp_align-len>
+      <Hsp_qseq>LGWDFSTQQVKVVAVD--AELNVFYEESVHFDRDLPEFGTQGGVHVHKDGLTVTSPVLMWVQALDIILEKMKASGFDFS--QVLALSGAGQQHGSIYWKAGAQQALTSLSPDLRLHQQLQDCFSISDCPVWMDSSTTAQCRQLEAAVGGAQALSCLTGSRAYERFTGNQIAKIYQQNPEAYSHTERISLVSSFAASLFLGSYSPIDYSDGSGMNLLQIQDKVWSQACLGAC</Hsp_qseq>
+      <Hsp_hseq>IGIDLGTSGVKVILLNEQGEVVAAQTEKLTVSRPHPLWSEQDPEQ--------------WWQATD---RAMKALGDQHSLQDVKALGIAGQMHGATL--LDAQQRV--LRPAI----------------LWNDGRCAQECTLLEARVPQSR---VITGNLMMPGFTAPKLLWVQRHEPEIFRQIDKVLLPKDYLRLRMTGEFAS-DMSDAAGTMWLDVAKRDWSDVMLQAC</Hsp_hseq>
+      <Hsp_midline>+G D  T  VKV+ ++   E+     E +   R  P +  Q                  W QA D     MKA G   S   V AL  AGQ HG+      AQQ +  L P +                +W D     +C  LEA V  ++    +TG+     FT  ++  + +  PE +   +++ L   +      G ++  D SD +G   L +  + WS   L AC</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>112</Statistics_hsp-len>
+      <Statistics_eff-space>12379505528</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

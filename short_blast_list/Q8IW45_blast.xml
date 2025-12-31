@@ -1,0 +1,182 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|Q8IW45|NNRD_HUMAN ATP-dependent (S)-NAD(P)H-hydrate dehydratase OS=Homo sapiens OX=9606 GN=NAXD PE=1 SV=1</BlastOutput_query-def>
+  <BlastOutput_query-len>347</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|Q8IW45|NNRD_HUMAN ATP-dependent (S)-NAD(P)H-hydrate dehydratase OS=Homo sapiens OX=9606 GN=NAXD PE=1 SV=1</Iteration_query-def>
+  <Iteration_query-len>347</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|6EFW|A</Hit_id>
+  <Hit_def>Chain A, ATP-dependent (S)-NAD(P)H-hydrate dehydratase [Cryptococcus neoformans var. grubii H99] &gt;pdb|6EFX|A Chain A, ATP-dependent (S)-NAD(P)H-hydrate dehydratase [Cryptococcus neoformans var. grubii H99]</Hit_def>
+  <Hit_accession>6EFW_A</Hit_accession>
+  <Hit_len>354</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>234.958</Hsp_bit-score>
+      <Hsp_score>598</Hsp_score>
+      <Hsp_evalue>3.09552e-74</Hsp_evalue>
+      <Hsp_query-from>48</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>342</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>135</Hsp_identity>
+      <Hsp_positive>194</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>334</Hsp_align-len>
+      <Hsp_qseq>KDMENTLQLVRNIIPPLSSTKHKGQDGRIGVVGGCQEYTGAPYFAAISALKVGADLSHVFCASAAAPVIKAYSPELIVHPVLDSPNAVHEVEKWLP----RLHALVVGPGLGRDDALLRNVQGILEVSKARD-IPVVIDADGLWLVAQQPALIH---GYRKAVLTPNHVEFSRLYDAVLRGPMDSDDSHGSVL-RLSQALGNVTVVQKGERDILSNG---------------QQVLVCSQEGSSRRCGGQGDLLSGSLGVLVHWA--LLAGPQKTNGSSP----------LLVAAFGACSLTRQCNHQAFQKHGRSTTTSDMIAEVGAAFSKLF</Hsp_qseq>
+      <Hsp_hseq>KQHAHILSLARSMIPPLHPKLHKGQAGRIGVLGGSGDYSGAPYFSSMGAMRFGADLAHVICEPSAGAVIKTYSPDLIVHTILDPQKSREDIRSALKGVMSRLHVLIIGPGLGRDDHMQSCAKIAFELAKDMEQMGVVVDADGLWLVQNEPKVVMDWPGVPRIILTPNVMEFKRLCDTM---KINASGPHTSLCPQLATALGNATIIQKGPSDIISNGLKIPFALLSDESEEEQNYLEVKVEGGLKRVGGQGDILSGSTGVLLAWGSEWVRGTYEHVGHPPPQDKAIKENIPVLAAYGASTFNRTVSKRGFQKKGRSMVTGDLVDMVGEVYEEVF</Hsp_hseq>
+      <Hsp_midline>K   + L L R++IPPL    HKGQ GRIGV+GG  +Y+GAPYF+++ A++ GADL+HV C  +A  VIK YSP+LIVH +LD   +  ++   L     RLH L++GPGLGRDD +    +   E++K  + + VV+DADGLWLV  +P ++    G  + +LTPN +EF RL D +    +++   H S+  +L+ ALGN T++QKG  DI+SNG               Q  L    EG  +R GGQGD+LSGS GVL+ W    + G  +  G  P           ++AA+GA +  R  + + FQK GRS  T D++  VG  + ++F</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|3RRB|A</Hit_id>
+  <Hit_def>Chain A, Bifunctional NAD(P)H-hydrate repair enzyme Nnr [Thermotoga maritima] &gt;pdb|3RRE|A Chain A, Bifunctional NAD(P)H-hydrate repair enzyme Nnr [Thermotoga maritima] &gt;pdb|3RRF|A Chain A, Bifunctional NAD(P)H-hydrate repair enzyme Nnr [Thermotoga maritima] &gt;pdb|3RRJ|A Chain A, Bifunctional NAD(P)H-hydrate repair enzyme Nnr [Thermotoga maritima] &gt;pdb|3RS8|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima in complex with ADP-ribose [Thermotoga maritima MSB8] &gt;pdb|3RS9|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima in complex with P1,P3-Di(adenosine-5&apos;) triphosphate [Thermotoga maritima MSB8] &gt;pdb|3RSF|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima in complex with P1,P4-Di(adenosine-5&apos;) tetraphosphate [Thermotoga maritima MSB8] &gt;pdb|3RSG|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NAD. [Thermotoga maritima MSB8] &gt;pdb|3RSQ|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADH [Thermotoga maritima MSB8] &gt;pdb|3RSS|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADP [Thermotoga maritima MSB8] &gt;pdb|3RT7|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima in complex with ADP-glucose [Thermotoga maritima MSB8] &gt;pdb|3RT9|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with Coenzyme A [Thermotoga maritima MSB8] &gt;pdb|3RTA|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with Acetyl Coenzyme A [Thermotoga maritima MSB8] &gt;pdb|3RTB|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with Adenosine-3&apos;-5&apos;-Diphosphate [Thermotoga maritima] &gt;pdb|3RTC|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NAD and ATP. [Thermotoga maritima MSB8] &gt;pdb|3RTD|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADH and ADP. [Thermotoga maritima MSB8] &gt;pdb|3RTE|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADP and ATP. [Thermotoga maritima MSB8] &gt;pdb|3RTG|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with Coenzyme A and ATP [Thermotoga maritima MSB8] &gt;pdb|3RU2|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADPH. [Thermotoga maritima MSB8] &gt;pdb|3RU3|A Chain A, Crystal structure of tm0922, a fusion of a domain of unknown function and ADP/ATP-dependent NAD(P)H-hydrate dehydratase from Thermotoga maritima soaked with NADPH and ATP. [Thermotoga maritima MSB8]</Hit_def>
+  <Hit_accession>3RRB_A</Hit_accession>
+  <Hit_len>502</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>75.485</Hsp_bit-score>
+      <Hsp_score>184</Hsp_score>
+      <Hsp_evalue>2.19403e-14</Hsp_evalue>
+      <Hsp_query-from>45</Hsp_query-from>
+      <Hsp_query-to>346</Hsp_query-to>
+      <Hsp_hit-from>216</Hsp_hit-from>
+      <Hsp_hit-to>502</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>79</Hsp_identity>
+      <Hsp_positive>133</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>308</Hsp_align-len>
+      <Hsp_qseq>HSIKDMENTLQLVRNIIPPLSSTKHKGQDGRIGVVGGCQEYTGAPYFAAISALKVGADLSHVFCASAAAPVIKAYSPELIVHPV-----LDSPNAVHEVEKWLPRLHALVVGPGLGRDDALLRNVQGILEVSKARDIPVVIDADGLWLVAQQPALIHGYRKAVLTPNHVEFSRLYDAVLRGPMDSDDSHGSVLRLSQALGN-VTVVQKGERDILSNGQQVLVCSQEGSSRRCGGQGDLLSGSLGVLVHWALLAGPQKTNGSSPLLVAAFGACSLTRQCNHQAFQKHGRSTTTSDMIAEVGAAFSKLFE</Hsp_qseq>
+      <Hsp_hseq>NSINRYVITREMVRSLLPERPRDSHKGTYGKVLIIAGSRLYSGAPVLSGMGSLKVGTGLVKLAVPFPQNLIATSRFPELISVPIDTEKGFFSLQNLQECLELSKDVDVVAIGPGLGNNEHVREFVN---EFLKTLEKPAVIDADAIN-VLDTSVLKERKSPAVLTPHPGEMARLVKKTV-----GDVKYNYELAEEFAKENDCVLVLKSATTIVTDGEKTLFNITGNTGLSKGGSGDVLTGMIAGFIAQGL--SPLEASTVSVYL-HGFAA---------ELFEQDERGLTASELLRLIPEAIRRLKE</Hsp_hseq>
+      <Hsp_midline>+SI     T ++VR+++P      HKG  G++ ++ G + Y+GAP  + + +LKVG  L  +        +  +  PELI  P+       S   + E  +    +  + +GPGLG ++ +   V    E  K  + P VIDAD +  V     L      AVLTP+  E +RL    +      D  +   L    A  N   +V K    I+++G++ L      +    GG GD+L+G +   +   L   P + +  S  L   F A         + F++  R  T S+++  +  A  +L E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|2AX3|A</Hit_id>
+  <Hit_def>Chain A, CRYSTAL STRUCTURE OF A PUTATIVE CARBOHYDRATE KINASE (TM0922) FROM THERMOTOGA MARITIMA MSB8 AT 2.25 A RESOLUTION [Thermotoga maritima MSB8]</Hit_def>
+  <Hit_accession>2AX3_A</Hit_accession>
+  <Hit_len>502</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>72.4034</Hsp_bit-score>
+      <Hsp_score>176</Hsp_score>
+      <Hsp_evalue>2.16365e-13</Hsp_evalue>
+      <Hsp_query-from>45</Hsp_query-from>
+      <Hsp_query-to>346</Hsp_query-to>
+      <Hsp_hit-from>216</Hsp_hit-from>
+      <Hsp_hit-to>502</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>80</Hsp_identity>
+      <Hsp_positive>131</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>308</Hsp_align-len>
+      <Hsp_qseq>HSIKDMENTLQLVRNIIPPLSSTKHKGQDGRIGVVGGCQEYTGAPYFAAISALKVGADLSHVFCASAAAPVIKAYSPELIVHPV-----LDSPNAVHEVEKWLPRLHALVVGPGLGRDDALLRNVQGILEVSKARDIPVVIDADGLWLVAQQPALIHGYRKAVLTPNHVEFSRLYDAVLRGPMDSDDSHGSVLRLSQALGNVTV-VQKGERDILSNGQQVLVCSQEGSSRRCGGQGDLLSGSLGVLVHWALLAGPQKTNGSSPLLVAAFGACSLTRQCNHQAFQKHGRSTTTSDMIAEVGAAFSKLFE</Hsp_qseq>
+      <Hsp_hseq>NSINRYVITREXVRSLLPERPRDSHKGTYGKVLIIAGSRLYSGAPVLSGXGSLKVGTGLVKLAVPFPQNLIATSRFPELISVPIDTEKGFFSLQNLQECLELSKDVDVVAIGPGLGNNEHVREFVNEFL---KTLEKPAVIDADAIN-VLDTSVLKERKSPAVLTPHPGEXARLVKKTV-----GDVKYNYELAEEFAKENDCVLVLKSATTIVTDGEKTLFNITGNTGLSKGGSGDVLTGXIAGFIAQGL--SPLEASTVSVYL-HGFAA---------ELFEQDERGLTASELLRLIPEAIRRLKE</Hsp_hseq>
+      <Hsp_midline>+SI     T + VR+++P      HKG  G++ ++ G + Y+GAP  +   +LKVG  L  +        +  +  PELI  P+       S   + E  +    +  + +GPGLG ++ +   V   L   K  + P VIDAD +  V     L      AVLTP+  E +RL    +      D  +   L    A  N  V V K    I+++G++ L      +    GG GD+L+G +   +   L   P + +  S  L   F A         + F++  R  T S+++  +  A  +L E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|3BGK|A</Hit_id>
+  <Hit_def>Chain A, The crystal structure of hypothetic protein SMU.573 from Streptococcus mutans [Streptococcus mutans]</Hit_def>
+  <Hit_accession>3BGK_A</Hit_accession>
+  <Hit_len>311</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>60.8474</Hsp_bit-score>
+      <Hsp_score>146</Hsp_score>
+      <Hsp_evalue>7.94951e-10</Hsp_evalue>
+      <Hsp_query-from>56</Hsp_query-from>
+      <Hsp_query-to>285</Hsp_query-to>
+      <Hsp_hit-from>41</Hsp_hit-from>
+      <Hsp_hit-to>261</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>52</Hsp_identity>
+      <Hsp_positive>97</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>230</Hsp_align-len>
+      <Hsp_qseq>LVRNIIPPLSSTKHKGQDGRIGVVGGCQEYTGAPYFAAISALKVGADLSHVFCASAAAPVIKAYSPELIVHPVLDSPNAVHEVEKWLPRLHALVVGPGLGRDDALLRNVQGILEVSKARDIPVVIDADGLWLVAQQPALIHGYRKAVLTPNHVEFSRLYDAVLRGPMDSDDSHGSVLRLSQALGNVTVVQKGERDILSNGQQVLVCSQEGSSRRCGGQGDLLSGSLGVLV</Hsp_qseq>
+      <Hsp_hseq>LTKKIIKPRPLNSHKGTFGRVLLIGGNYPYGGAIIXAALACVNSGAGLVTVATHKDNITALHSHLPEAXAFDXVEKDRLSEQITA----ADVVLXGPGLAEDDLAQTTFDVVWQAIEPKQT-LIIDGSAINLLAKRKPAIWPTKQIILTPHQKEWERLSGLTIPEQIEA----ATQTALAHFPKETILVAKSHQTKIYQGQKIGHIQVGGPYQATGGXGDTLAGXIAGFV</Hsp_hseq>
+      <Hsp_midline>L + II P     HKG  GR+ ++GG   Y GA   AA++ +  GA L  V         + ++ PE      ++      ++         ++ GPGL  DD        + +  + +   ++ID   + L+A++   I   ++ +LTP+  E+ RL    +   +++     +   L+       +V K  +  +  GQ++      G  +  GG GD L+G +   V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|2R3B|A</Hit_id>
+  <Hit_def>Chain A, YjeF-related protein [Enterococcus faecalis V583] &gt;pdb|2R3B|B Chain B, YjeF-related protein [Enterococcus faecalis V583] &gt;pdb|2R3E|A Chain A, YjeF-related protein [Enterococcus faecalis V583]</Hit_def>
+  <Hit_accession>2R3B_A</Hit_accession>
+  <Hit_len>310</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.2838</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>0.000186632</Hsp_evalue>
+      <Hsp_query-from>56</Hsp_query-from>
+      <Hsp_query-to>213</Hsp_query-to>
+      <Hsp_hit-from>27</Hsp_hit-from>
+      <Hsp_hit-to>179</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>72</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>158</Hsp_align-len>
+      <Hsp_qseq>LVRNIIPPLSSTKHKGQDGRIGVVGGCQEYTGAPYFAAISALKVGADLSHVFCASAAAPVIKAYSPELIVHPVLDSPNAVHEVEKWLPRLHALVVGPGLGRDDALLRNVQGILEVSKARDIPVVIDADGLWLVAQQPALIHGYRKAVLTPNHVEFSRL</Hsp_qseq>
+      <Hsp_hseq>ILEEVITQRPSDSYKSNFGRVVLIGGNRQYGGAIIXSTEACINSGAGLTTVITDVKNHGPLHARCPEAXVVGFEETVLLTNVVEQ----ADVILIGPGLGLDATAQQILKXVLAQHQKQQW-LIIDGSAITLFSQGNFSLTYPEKVVFTPHQXEWQRL</Hsp_hseq>
+      <Hsp_midline>++  +I    S  +K   GR+ ++GG ++Y GA   +  + +  GA L+ V         + A  PE  V    ++    + VE+       +++GPGLG D    + ++ +L   + +   ++ID   + L +Q    +    K V TP+  E+ RL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>108</Statistics_hsp-len>
+      <Statistics_eff-space>7140183077</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

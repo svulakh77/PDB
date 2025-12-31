@@ -1,0 +1,266 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|P16930|FAAA_HUMAN Fumarylacetoacetase OS=Homo sapiens OX=9606 GN=FAH PE=1 SV=2</BlastOutput_query-def>
+  <BlastOutput_query-len>419</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|P16930|FAAA_HUMAN Fumarylacetoacetase OS=Homo sapiens OX=9606 GN=FAH PE=1 SV=2</Iteration_query-def>
+  <Iteration_query-len>419</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|1HYO|A</Hit_id>
+  <Hit_def>Chain A, FUMARYLACETOACETATE HYDROLASE [Mus musculus] &gt;pdb|1HYO|B Chain B, FUMARYLACETOACETATE HYDROLASE [Mus musculus] &gt;pdb|2HZY|A Chain A, Fumarylacetoacetase [Mus musculus] &gt;pdb|2HZY|B Chain B, Fumarylacetoacetase [Mus musculus]</Hit_def>
+  <Hit_accession>1HYO_A</Hit_accession>
+  <Hit_len>421</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>795.423</Hsp_bit-score>
+      <Hsp_score>2053</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>419</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>373</Hsp_identity>
+      <Hsp_positive>399</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>MSFIPVAEDSDFPIHNLPYGVFSTRGDPRPRIGVAIGDQILDLSIIKHLFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPALLPS</Hsp_qseq>
+      <Hsp_hseq>MSFIPVAEDSDFPIQNLPYGVFSTQSNPKPRIGVAIGDQILDLSVIKHLFTGPALSKHQHVFDETTLNNFMGLGQAAWKEARASLQNLLSASQARLRDDKELRQRAFTSQASATMHLPATIGDYTDFYSSRQHATNVGIMFRGKENALLPNWLHLPVGYHGRASSIVVSGTPIRRPMGQMRPDNSKPPVYGACRLLDMELEMAFFVGPGNRFGEPIPISKAHEHIFGMVLMNDWSARDIQQWEYVPLGPFLGKSFGTTISPWVVPMDALMPFVVPNPKQDPKPLPYLCHSQPYTFDINLSVSLKGEGMSQAATICRSNFKHMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGSDPESFGSMLELSWKGTKAIDVGQGQTRTFLLDGDEVIITGHCQGDGYRVGFGQCAGKVLPALSPA</Hsp_hseq>
+      <Hsp_midline>MSFIPVAEDSDFPI NLPYGVFST+ +P+PRIGVAIGDQILDLS+IKHLFTGP LSKHQ VF++ TLN+FMGLGQAAWKEAR  LQNLLS SQARLRDD ELR+ AF SQASATMHLPATIGDYTDFYSSRQHATNVGIMFR KENAL+PNWLHLPVGYHGRASS+VVSGTPIRRPMGQM+PD+SKPPVYGAC+LLDMELEMAFFVGPGNR GEPIPISKAHEHIFGMVLMNDWSARDIQ+WEYVPLGPFLGKSFGTT+SPWVVPMDALMPF VPNPKQDP+PLPYLCH +PYTFDINLSV+LKGEGMSQAATIC+SNFK+MYWTMLQQLTHHSVNGCNLRPGDLLASGTISG +PE+FGSMLELSWKGTK ID+G GQTR FLLDGDEVIITG+CQGDGYR+GFGQCAGKVLPAL P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|1QCO|A</Hit_id>
+  <Hit_def>Chain A, FUMARYLACETOACETATE HYDROLASE [Mus musculus] &gt;pdb|1QCO|B Chain B, FUMARYLACETOACETATE HYDROLASE [Mus musculus]</Hit_def>
+  <Hit_accession>1QCO_A</Hit_accession>
+  <Hit_len>423</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>795.038</Hsp_bit-score>
+      <Hsp_score>2052</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>419</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>373</Hsp_identity>
+      <Hsp_positive>399</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>MSFIPVAEDSDFPIHNLPYGVFSTRGDPRPRIGVAIGDQILDLSIIKHLFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPALLPS</Hsp_qseq>
+      <Hsp_hseq>MSFIPVAEDSDFPIQNLPYGVFSTQSNPKPRIGVAIGDQILDLSVIKHLFTGPALSKHQHVFDETTLNNFMGLGQAAWKEARASLQNLLSASQARLRDDKELRQRAFTSQASATMHLPATIGDYTDFYSSRQHATNVGIMFRGKENALLPNWLHLPVGYHGRASSIVVSGTPIRRPMGQMRPDNSKPPVYGACRLLDMELEMAFFVGPGNRFGEPIPISKAHEHIFGMVLMNDWSARDIQQWEYVPLGPFLGKSFGTTISPWVVPMDALMPFVVPNPKQDPKPLPYLCHSQPYTFDINLSVSLKGEGMSQAATICRSNFKHMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGSDPESFGSMLELSWKGTKAIDVGQGQTRTFLLDGDEVIITGHCQGDGYRVGFGQCAGKVLPALSPA</Hsp_hseq>
+      <Hsp_midline>MSFIPVAEDSDFPI NLPYGVFST+ +P+PRIGVAIGDQILDLS+IKHLFTGP LSKHQ VF++ TLN+FMGLGQAAWKEAR  LQNLLS SQARLRDD ELR+ AF SQASATMHLPATIGDYTDFYSSRQHATNVGIMFR KENAL+PNWLHLPVGYHGRASS+VVSGTPIRRPMGQM+PD+SKPPVYGAC+LLDMELEMAFFVGPGNR GEPIPISKAHEHIFGMVLMNDWSARDIQ+WEYVPLGPFLGKSFGTT+SPWVVPMDALMPF VPNPKQDP+PLPYLCH +PYTFDINLSV+LKGEGMSQAATIC+SNFK+MYWTMLQQLTHHSVNGCNLRPGDLLASGTISG +PE+FGSMLELSWKGTK ID+G GQTR FLLDGDEVIITG+CQGDGYR+GFGQCAGKVLPAL P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|1QQJ|A</Hit_id>
+  <Hit_def>Chain A, FUMARYLACETOACETATE HYDROLASE [Mus musculus] &gt;pdb|1QQJ|B Chain B, FUMARYLACETOACETATE HYDROLASE [Mus musculus]</Hit_def>
+  <Hit_accession>1QQJ_A</Hit_accession>
+  <Hit_len>419</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>794.653</Hsp_bit-score>
+      <Hsp_score>2051</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>419</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>419</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>373</Hsp_identity>
+      <Hsp_positive>399</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>MSFIPVAEDSDFPIHNLPYGVFSTRGDPRPRIGVAIGDQILDLSIIKHLFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPALLPS</Hsp_qseq>
+      <Hsp_hseq>MSFIPVAEDSDFPIQNLPYGVFSTQSNPKPRIGVAIGDQILDLSVIKHLFTGPALSKHQHVFDETTLNNFMGLGQAAWKEARASLQNLLSASQARLRDDKELRQRAFTSQASATMHLPATIGDYTDFYSSRQHATNVGIMFRGKENALLPNWLHLPVGYHGRASSIVVSGTPIRRPMGQMRPDNSKPPVYGACRLLDMELEMAFFVGPGNRFGEPIPISKAHEHIFGMVLMNDWSARDIQQWEYVPLGPFLGKSFGTTISPWVVPMDALMPFVVPNPKQDPKPLPYLCHSQPYTFDINLSVSLKGEGMSQAATICRSNFKHMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGSDPESFGSMLELSWKGTKAIDVGQGQTRTFLLDGDEVIITGHCQGDGYRVGFGQCAGKVLPALSPA</Hsp_hseq>
+      <Hsp_midline>MSFIPVAEDSDFPI NLPYGVFST+ +P+PRIGVAIGDQILDLS+IKHLFTGP LSKHQ VF++ TLN+FMGLGQAAWKEAR  LQNLLS SQARLRDD ELR+ AF SQASATMHLPATIGDYTDFYSSRQHATNVGIMFR KENAL+PNWLHLPVGYHGRASS+VVSGTPIRRPMGQM+PD+SKPPVYGAC+LLDMELEMAFFVGPGNR GEPIPISKAHEHIFGMVLMNDWSARDIQ+WEYVPLGPFLGKSFGTT+SPWVVPMDALMPF VPNPKQDP+PLPYLCH +PYTFDINLSV+LKGEGMSQAATIC+SNFK+MYWTMLQQLTHHSVNGCNLRPGDLLASGTISG +PE+FGSMLELSWKGTK ID+G GQTR FLLDGDEVIITG+CQGDGYR+GFGQCAGKVLPAL P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|1QCN|A</Hit_id>
+  <Hit_def>Chain A, FUMARYLACETOACETATE HYDROLASE [Mus musculus] &gt;pdb|1QCN|B Chain B, FUMARYLACETOACETATE HYDROLASE [Mus musculus]</Hit_def>
+  <Hit_accession>1QCN_A</Hit_accession>
+  <Hit_len>421</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>756.133</Hsp_bit-score>
+      <Hsp_score>1951</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>419</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>357</Hsp_identity>
+      <Hsp_positive>383</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>418</Hsp_align-len>
+      <Hsp_qseq>SFIPVAEDSDFPIHNLPYGVFSTRGDPRPRIGVAIGDQILDLSIIKHLFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPALLPS</Hsp_qseq>
+      <Hsp_hseq>SFIPVAEDSDFPIQNLPYGVFSTQSNPKPRIGVAIGDQILDLSVIKHLFTGPALSKHQHVFDETTLNNFXGLGQAAWKEARASLQNLLSASQARLRDDKELRQRAFTSQASATXHLPATIGDYTDFYSSRQHATNVGIXFRGKENALLPNWLHLPVGYHGRASSIVVSGTPIRRPXGQXRPDNSKPPVYGACRLLDXELEXAFFVGPGNRFGEPIPISKAHEHIFGXVLXNDWSARDIQQWEYVPLGPFLGKSFGTTISPWVVPXDALXPFVVPNPKQDPKPLPYLCHSQPYTFDINLSVSLKGEGXSQAATICRSNFKHXYWTXLQQLTHHSVNGCNLRPGDLLASGTISGSDPESFGSXLELSWKGTKAIDVGQGQTRTFLLDGDEVIITGHCQGDGYRVGFGQCAGKVLPALSPA</Hsp_hseq>
+      <Hsp_midline>SFIPVAEDSDFPI NLPYGVFST+ +P+PRIGVAIGDQILDLS+IKHLFTGP LSKHQ VF++ TLN+F GLGQAAWKEAR  LQNLLS SQARLRDD ELR+ AF SQASAT HLPATIGDYTDFYSSRQHATNVGI FR KENAL+PNWLHLPVGYHGRASS+VVSGTPIRRP GQ +PD+SKPPVYGAC+LLD ELE AFFVGPGNR GEPIPISKAHEHIFG VL NDWSARDIQ+WEYVPLGPFLGKSFGTT+SPWVVP DAL PF VPNPKQDP+PLPYLCH +PYTFDINLSV+LKGEG SQAATIC+SNFK+ YWT LQQLTHHSVNGCNLRPGDLLASGTISG +PE+FGS LELSWKGTK ID+G GQTR FLLDGDEVIITG+CQGDGYR+GFGQCAGKVLPAL P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|5TI1|A</Hit_id>
+  <Hit_def>Chain A, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|B Chain B, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|C Chain C, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|D Chain D, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|E Chain E, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|F Chain F, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|G Chain G, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400] &gt;pdb|5TI1|H Chain H, Fumarylacetoacetate hydrolase [Paraburkholderia xenovorans LB400]</Hit_def>
+  <Hit_accession>5TI1_A</Hit_accession>
+  <Hit_len>444</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>516.924</Hsp_bit-score>
+      <Hsp_score>1330</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>11</Hsp_query-from>
+      <Hsp_query-to>416</Hsp_query-to>
+      <Hsp_hit-from>36</Hsp_hit-from>
+      <Hsp_hit-to>443</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>239</Hsp_identity>
+      <Hsp_positive>301</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>408</Hsp_align-len>
+      <Hsp_qseq>DFPIHNLPYGVFSTRGDPRPRIGVAIGDQILDLSIIKH--LFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPAL</Hsp_qseq>
+      <Hsp_hseq>DFSIQNLPFGIFSDGLNATRRVGVAIGDSIVDLAALESAGLLSVPSTGAGDSVFVRDALNDFIALGRDAWRSVRVQLSRLLSRDDATLRDDAELRGRALIRQADAQLHLPVQIPGYTDFYSSKEHATNVGSMFRDPKNALLPNWSEMPIGYNGRASSVVVSGTPVRRPNGQLKLPDQERPVFGACRKLDIELETGFVIGAGNALGEPVTCADAEAHIFGMVLLNDWSARDIQQWEYVPLGPFNAKTFATTISPWIVTLDALEPFRVAQPAQDPQPLAYLRHDGEHAFDITLEVTLRPQQAKEASTITRTNFKHMYWTMAQQLAHHTVSGCNTRVGDLMGSGTISGPTEDSFGSLLELTWNGKKPLELREGGTRSFIEDGDELTLAGWCQGEGYRVGFGVCAGEILPAL</Hsp_hseq>
+      <Hsp_midline>DF I NLP+G+FS   +   R+GVAIGD I+DL+ ++   L + P       VF +  LN F+ LG+ AW+  RV L  LLS   A LRDD ELR  A I QA A +HLP  I  YTDFYSS++HATNVG MFRD +NAL+PNW  +P+GY+GRASSVVVSGTP+RRP GQ+K  D + PV+GAC+ LD+ELE  F +G GN LGEP+  + A  HIFGMVL+NDWSARDIQ+WEYVPLGPF  K+F TT+SPW+V +DAL PF V  P QDP+PL YL HD  + FDI L V L+ +   +A+TI ++NFK+MYWTM QQL HH+V+GCN R GDL+ SGTISGP  ++FGS+LEL+W G KP++L  G TR F+ DGDE+ + G+CQG+GYR+GFG CAG++LPAL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>pdb|4QKU|A</Hit_id>
+  <Hit_def>Chain A, hydrolase [Burkholderia cenocepacia J2315] &gt;pdb|4QKU|B Chain B, hydrolase [Burkholderia cenocepacia J2315] &gt;pdb|4QKU|C Chain C, hydrolase [Burkholderia cenocepacia J2315] &gt;pdb|4QKU|D Chain D, hydrolase [Burkholderia cenocepacia J2315]</Hit_def>
+  <Hit_accession>4QKU_A</Hit_accession>
+  <Hit_len>441</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>514.227</Hsp_bit-score>
+      <Hsp_score>1323</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>415</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>438</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>244</Hsp_identity>
+      <Hsp_positive>304</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>SFIPVAED--SDFPIHNLPYGVFS-TRGDPRPRIGVAIGDQILDLSIIKH--LFTGPVLSKHQDVFNQPTLNSFMGLGQAAWKEARVFLQNLLSVSQARLRDDTELRKCAFISQASATMHLPATIGDYTDFYSSRQHATNVGIMFRDKENALMPNWLHLPVGYHGRASSVVVSGTPIRRPMGQMKPDDSKPPVYGACKLLDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQTRKFLLDGDEVIITGYCQGDGYRIGFGQCAGKVLPA</Hsp_qseq>
+      <Hsp_hseq>SWIETANDPACDFPIQNLPFGIFSDAKGARRP--GVALGDQIVDLAALARAGLVTLPA---GADVLAAPTLNAFIALGRDAWRSVRVQLSALFSRDDATLRDDAALRAQVLVAQRDATLHLPVEIPGYTDFYSSKEHATNVGSMFRDPKNALLPNWSEMPIGYNGRASSVVVSGTPVRRPNGQLKLPDQERPVFGACRKLDIELETGFIVGKGNALGEPIACEDAEAHIFGMVLLNDWSARDIQQWEYVPLGPFNSKGFATTISPWIVTLDALEPFRVAQPEQSPQPLAYLRHAGKHAFDIALEVTLRAEGAAEATSICRTNFRHMYWTMAQQLAHHTVAGCNTRVGDLMGSGTISGPTKDSFGSLLELTWNGKEPVALNGGGSRTFIEDGDELTLAGWCQGDGYRVGFGTCAGRILPA</Hsp_hseq>
+      <Hsp_midline>S+I  A D   DFPI NLP+G+FS  +G  RP  GVA+GDQI+DL+ +    L T P      DV   PTLN+F+ LG+ AW+  RV L  L S   A LRDD  LR    ++Q  AT+HLP  I  YTDFYSS++HATNVG MFRD +NAL+PNW  +P+GY+GRASSVVVSGTP+RRP GQ+K  D + PV+GAC+ LD+ELE  F VG GN LGEPI    A  HIFGMVL+NDWSARDIQ+WEYVPLGPF  K F TT+SPW+V +DAL PF V  P+Q P+PL YL H   + FDI L V L+ EG ++A +IC++NF++MYWTM QQL HH+V GCN R GDL+ SGTISGP  ++FGS+LEL+W G +P+ L  G +R F+ DGDE+ + G+CQGDGYR+GFG CAG++LPA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>pdb|6IYM|A</Hit_id>
+  <Hit_def>Chain A, 5-oxopent-3-ene-1,2,5-tricarboxylate decarboxylase [Exiguobacterium antarcticum B7] &gt;pdb|6IYM|B Chain B, 5-oxopent-3-ene-1,2,5-tricarboxylate decarboxylase [Exiguobacterium antarcticum B7]</Hit_def>
+  <Hit_accession>6IYM_A</Hit_accession>
+  <Hit_len>285</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>4.56726e-06</Hsp_evalue>
+      <Hsp_query-from>196</Hsp_query-from>
+      <Hsp_query-to>353</Hsp_query-to>
+      <Hsp_hit-from>121</Hsp_hit-from>
+      <Hsp_hit-to>244</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>47</Hsp_identity>
+      <Hsp_positive>70</Hsp_positive>
+      <Hsp_gaps>36</Hsp_gaps>
+      <Hsp_align-len>159</Hsp_align-len>
+      <Hsp_qseq>LDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCHDEPYT-FDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISG</Hsp_qseq>
+      <Hsp_hseq>LDYEGELAIIIGTTGRDLTP---ENALEHVFGYSIINDVTARDLQK-EHVQF--FRGKS-----------LDGFCPFG-----------PVIVTEDAFDPADVLVETRVNGELRQSGST------KLMLRDVVTILTEVS-RGMTLEAGDVIATGTPAG</Hsp_hseq>
+      <Hsp_midline>LD E E+A  +G   R   P     A EH+FG  ++ND +ARD+QK E+V    F GKS           +D   PF            P +  ++ +   D+ +   + GE     +T      K M   ++  LT  S  G  L  GD++A+GT +G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>pdb|8SKY|A</Hit_id>
+  <Hit_def>Chain A, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis] &gt;pdb|8SKY|B Chain B, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis] &gt;pdb|8SUT|A Chain A, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis] &gt;pdb|8SUT|B Chain B, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis] &gt;pdb|8SUU|A Chain A, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis] &gt;pdb|8SUU|B Chain B, Fumarylacetoacetate hydrolase family protein [Bacillus subtilis]</Hit_def>
+  <Hit_accession>8SKY_A</Hit_accession>
+  <Hit_len>312</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>7.61936e-06</Hsp_evalue>
+      <Hsp_query-from>196</Hsp_query-from>
+      <Hsp_query-to>393</Hsp_query-to>
+      <Hsp_hit-from>148</Hsp_hit-from>
+      <Hsp_hit-to>292</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>58</Hsp_identity>
+      <Hsp_positive>85</Hsp_positive>
+      <Hsp_gaps>63</Hsp_gaps>
+      <Hsp_align-len>203</Hsp_align-len>
+      <Hsp_qseq>LDMELEMAFFVGPGNRLGEPIPISKAHEHIFGMVLMNDWSARDIQKWEYVPLGPFLGKSFGTTVSPWVVPMDALMPFAVPNPKQDPRPLPYLCH----DEPYTFDINLSVNLKGEGMSQAATICKSNFKYMYWTMLQQLTHHSVNGCNLRPGDLLASGTISGPEPENFGSMLELSWKGTKPIDLGNGQT-RKFLLDGDEVIIT</Hsp_qseq>
+      <Hsp_hseq>LDYEGELAVVIG---KSGTRISKEDAYDHVFGYTIVNDITARDLQKRHK---QFFIGKSLDTT-----CPMG-----------------PVLVHKSSIQEPERLKVETRVN--GE-LRQSGS--ASDMIFSIPELIETLS----KGMTLEAGDIIATGTPSG---------------------VGKGFTPPKFLRSGDKIDIT</Hsp_hseq>
+      <Hsp_midline>LD E E+A  +G   + G  I    A++H+FG  ++ND +ARD+QK        F+GKS  TT      PM                  P L H     EP    +   VN  GE + Q+ +   S+  +    +++ L+     G  L  GD++A+GT SG                     +G G T  KFL  GD++ IT</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>110</Statistics_hsp-len>
+      <Statistics_eff-space>9126653355</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

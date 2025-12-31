@@ -1,0 +1,434 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|Q02083|NAAA_HUMAN N-acylethanolamine-hydrolyzing acid amidase OS=Homo sapiens OX=9606 GN=NAAA PE=1 SV=3</BlastOutput_query-def>
+  <BlastOutput_query-len>359</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|Q02083|NAAA_HUMAN N-acylethanolamine-hydrolyzing acid amidase OS=Homo sapiens OX=9606 GN=NAAA PE=1 SV=3</Iteration_query-def>
+  <Iteration_query-len>359</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|6DXW|A</Hit_id>
+  <Hit_def>Chain A, N-acylethanolamine-hydrolyzing acid amidase [Homo sapiens] &gt;pdb|6DXW|B Chain B, N-acylethanolamine-hydrolyzing acid amidase [Homo sapiens] &gt;pdb|6DXW|C Chain C, N-acylethanolamine-hydrolyzing acid amidase [Homo sapiens] &gt;pdb|6DXW|D Chain D, N-acylethanolamine-hydrolyzing acid amidase [Homo sapiens]</Hit_def>
+  <Hit_accession>6DXW_A</Hit_accession>
+  <Hit_len>341</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>679.478</Hsp_bit-score>
+      <Hsp_score>1752</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>359</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>341</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>329</Hsp_identity>
+      <Hsp_positive>329</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>331</Hsp_align-len>
+      <Hsp_qseq>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVFCTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_qseq>
+      <Hsp_hseq>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADALLVNLAYESSVFATSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_hseq>
+      <Hsp_midline>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLAD LLVNLAYESSVF TSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|6DXX|B</Hit_id>
+  <Hit_def>Chain B, N-acylethanolamine-hydrolyzing acid amidase subunit beta [Homo sapiens] &gt;pdb|6DXX|D Chain D, N-acylethanolamine-hydrolyzing acid amidase subunit beta [Homo sapiens] &gt;pdb|6DXX|F Chain F, N-acylethanolamine-hydrolyzing acid amidase subunit beta [Homo sapiens]</Hit_def>
+  <Hit_accession>6DXX_B</Hit_accession>
+  <Hit_len>234</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>487.263</Hsp_bit-score>
+      <Hsp_score>1253</Hsp_score>
+      <Hsp_evalue>4.05105e-175</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>359</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>234</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>234</Hsp_identity>
+      <Hsp_positive>234</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>234</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_qseq>
+      <Hsp_hseq>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_hseq>
+      <Hsp_midline>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPSRK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|6DXZ|B</Hit_id>
+  <Hit_def>Chain B, N-acylethanolamine acid amidase beta-subunit [Oryctolagus cuniculus] &gt;pdb|6DY0|B Chain B, N-acylethanolamine acid amidase beta-subunit [Oryctolagus cuniculus] &gt;pdb|6DY1|B Chain B, N-acylethanolamine acid amidase beta-subunit [Oryctolagus cuniculus]</Hit_def>
+  <Hit_accession>6DXZ_B</Hit_accession>
+  <Hit_len>232</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>439.884</Hsp_bit-score>
+      <Hsp_score>1130</Hsp_score>
+      <Hsp_evalue>1.81168e-156</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>232</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>205</Hsp_identity>
+      <Hsp_positive>220</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>232</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>CTSIVAQDSRGHVYHGRNLDYPYGSILRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDRGWWWENLVAALFLRHSPISWLLRTTLSEAESFEAAVYRLAKTPLIADVYYIVGGTNPREGVVITRNRDGPADIWPLDPLKGVWFLVETNYDHWKPAPEEDDRRTPAIKALNATGQAKLSLETLFQVLSVVPVYNNYTIYTTVMSAASPDKYMTRIRNPS</Hsp_hseq>
+      <Hsp_midline>CTSIVAQDSRGH+YHGRNLDYP+G++LRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERD+GWWWEN +AALF RH P+SWL+R TLSE+E+FEAAV +LAKTPLIADVYYIVGGT+PREGVVITRNRDGPADIWPLDPL G WF VETNYDHWKPAP+EDDRRT AIKALNATGQA LSLE LFQ+LSVVPVYNN+TIYTTVMSA SPDKYMTRIRNPS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|6DY2|B</Hit_id>
+  <Hit_def>Chain B, N-acylethanolamine acid amidase beta-subunit [Cavia porcellus] &gt;pdb|6DY2|D Chain D, N-acylethanolamine acid amidase beta-subunit [Cavia porcellus]</Hit_def>
+  <Hit_accession>6DY2_B</Hit_accession>
+  <Hit_len>233</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>427.172</Hsp_bit-score>
+      <Hsp_score>1097</Hsp_score>
+      <Hsp_evalue>2.15348e-151</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>233</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>204</Hsp_identity>
+      <Hsp_positive>217</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>233</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDER-DKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>CTSVVAQDSRGHIYHGRNLDYPFGDLLRKMTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPYKFTVSGDERADKGWWWENMIAALFQGHSPVSWLIRTTLSESEDFEASVYKLAKTPLIADVYYIVGGTAPGEGVVVTRNRGGPADIWPLDPLNGAWFRVETNYDHWKPVPKSDDRRTPAIKALNATGQANLSLEALFQVLSVVPVCNKITVYTTVMSAATPDKYMTRIRNLS</Hsp_hseq>
+      <Hsp_midline>CTS+VAQDSRGHIYHGRNLDYPFG++LRK+TVDVQFLKNGQIAFTGTTFIGYVGLWTGQSP+KFTVSGDER DKGWWWEN IAALF+ H PVSWLIR TLSESE+FEA+V KLAKTPLIADVYYIVGGT+P EGVV+TRNR GPADIWPLDPLNGAWFRVETNYDHWKP PK DDRRT AIKALNATGQANLSLEALFQ+LSVVPV N  T+YTTVMSA +PDKYMTRIRN S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|6DXY|B</Hit_id>
+  <Hit_def>Chain B, N-acylethanolamine-hydrolyzing acid amidase subunit beta [Mus musculus] &gt;pdb|6DXY|D Chain D, N-acylethanolamine-hydrolyzing acid amidase subunit beta [Mus musculus]</Hit_def>
+  <Hit_accession>6DXY_B</Hit_accession>
+  <Hit_len>232</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>414.075</Hsp_bit-score>
+      <Hsp_score>1063</Hsp_score>
+      <Hsp_evalue>2.89195e-146</Hsp_evalue>
+      <Hsp_query-from>127</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>232</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>195</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>231</Hsp_align-len>
+      <Hsp_qseq>TSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>TSIVAQDSQGRIYHGRNLDYPFGKILRKLTADVQFIKNGQIAFTGTTFVGYVGLWTGQSPHKFTISGDERDKGWWWENMIAALSLGHSPISWLIRKTLSESESFEAAVYTLAKTPLIADVYYIVGGTSPKEGVVITRDRGGPADIWPLDPLNGEWFRVETNYDHWKPAPKVDDRRTPAIKALNATGQAHLNLETLFQVLSLFPVYNSYTIYTTVMSAAEPDKYLTMIRNPS</Hsp_hseq>
+      <Hsp_midline>TSIVAQDS+G IYHGRNLDYPFG +LRKLT DVQF+KNGQIAFTGTTF+GYVGLWTGQSPHKFT+SGDERDKGWWWEN IAAL   H P+SWLIR TLSESE+FEAAV  LAKTPLIADVYYIVGGTSP+EGVVITR+R GPADIWPLDPLNG WFRVETNYDHWKPAPK DDRRT AIKALNATGQA+L+LE LFQ+LS+ PVYN++TIYTTVMSA  PDKY+T IRNPS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>pdb|6DXX|A</Hit_id>
+  <Hit_def>Chain A, N-acylethanolamine-hydrolyzing acid amidase subunit alpha [Homo sapiens] &gt;pdb|6DXX|C Chain C, N-acylethanolamine-hydrolyzing acid amidase subunit alpha [Homo sapiens] &gt;pdb|6DXX|E Chain E, N-acylethanolamine-hydrolyzing acid amidase subunit alpha [Homo sapiens]</Hit_def>
+  <Hit_accession>6DXX_A</Hit_accession>
+  <Hit_len>107</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>201.83</Hsp_bit-score>
+      <Hsp_score>512</Hsp_score>
+      <Hsp_evalue>1.64938e-64</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>125</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>107</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>97</Hsp_identity>
+      <Hsp_positive>97</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>97</Hsp_align-len>
+      <Hsp_qseq>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_qseq>
+      <Hsp_hseq>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_hseq>
+      <Hsp_midline>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>pdb|6DY3|B</Hit_id>
+  <Hit_def>Chain B, N-acylethanolamine-hydrolyzing acid amidase beta-subunit [Caenorhabditis elegans] &gt;pdb|6DY3|D Chain D, N-acylethanolamine-hydrolyzing acid amidase beta-subunit [Caenorhabditis elegans] &gt;pdb|6DY3|F Chain F, N-acylethanolamine-hydrolyzing acid amidase beta-subunit [Caenorhabditis elegans] &gt;pdb|6DY3|H Chain H, N-acylethanolamine-hydrolyzing acid amidase beta-subunit [Caenorhabditis elegans]</Hit_def>
+  <Hit_accession>6DY3_B</Hit_accession>
+  <Hit_len>234</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.963</Hsp_bit-score>
+      <Hsp_score>476</Hsp_score>
+      <Hsp_evalue>2.23344e-57</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>347</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>221</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>95</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>223</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYPFGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHI-PVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPD</Hsp_qseq>
+      <Hsp_hseq>CTSIVAQNSAGQIIHGRNLDYDMTELLKNITIHVDFVRNGTIQYSGLTFALYNGVLTGQRPGEYSVSLNARYSGAYIDNILMEFYTKFKRPVSFFIRDVLENQATYTEAVDAFSRTHLFSPSYIIVAGIKKNEGVVISRNRWSAANVYPLNVDANQWFLVETNFDNWK--KQGDDRRITAIQKLKELGRRNFDEKSMVEVLSTVPVRNNLTVFSTVMVPGLPD</Hsp_hseq>
+      <Hsp_midline>CTSIVAQ+S G I HGRNLDY    +L+ +T+ V F++NG I ++G TF  Y G+ TGQ P +++VS + R  G + +N +   + +   PVS+ IR  L     +  AV   ++T L +  Y IV G    EGVVI+RNR   A+++PL+     WF VETN+D+WK   + DDRR +AI+ L   G+ N   +++ ++LS VPV NN T+++TVM  G PD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>pdb|5U81|A</Hit_id>
+  <Hit_def>Chain A, Acid ceramidase isoform b [Heterocephalus glaber]</Hit_def>
+  <Hit_accession>5U81_A</Hit_accession>
+  <Hit_len>384</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>181.8</Hsp_bit-score>
+      <Hsp_score>460</Hsp_score>
+      <Hsp_evalue>2.72609e-53</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>355</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>376</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>114</Hsp_identity>
+      <Hsp_positive>179</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>362</Hsp_align-len>
+      <Hsp_qseq>SAASPPAAPRF-------NVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLI--GKVVLELERFLPQ-------PFTGEIRGMCDFMNLSLADCLLVNLAYESSVFCTSIVAQDSRGHIYHGRNLDYPF-------------GNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDERDKGWWWENAIAALFRRHIPVSWL---IRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVMSAGSPDKYMTRIRN</Hsp_qseq>
+      <Hsp_hseq>KSTYPPSGPTYRGPVPWYTINLDLPPYKRW------HELMVDKGPMLKIIVNSFKNMVNTFVPSGKVMQMVDQKLPDLLGQFSGPYEEEMKGIADVTEIPLGEIISFNIFYELFTMATSIITEDKKGHLLHVRNMDFGIFLGWNINNNTWVITEELKPLTVNLDFQRNSKTVFKATSFAGYVGMLTGFKPGQFSLTLNERFSMNGGYLGLLEWILGKKDASWIGFITRSVLENATSYEEAKNILAKTKLLAPAYFILGGNQSGEGCVITRERKDSLDIYELDPKQGRWYVVQTNYDRWKNPLFLDDRRTPAQTCLKRTTQESLSFATLYDILSTKPVLNKLTVFTALMDV-TKNHYEAYLRD</Hsp_hseq>
+      <Hsp_midline> +  PP+ P +        ++LD  P  RW      ++L + +  M ++I +     V+  +  GKV+  +++ LP        P+  E++G+ D   + L + +  N+ YE     TSI+ +D +GH+ H RN+D+                  L+ LTV++ F +N +  F  T+F GYVG+ TG  P +F+++ +ER         +          SW+    R+ L  + ++E A   LAKT L+A  Y+I+GG    EG VITR R    DI+ LDP  G W+ V+TNYD WK     DDRRT A   L  T Q +LS   L+ ILS  PV N  T++T +M   + + Y   +R+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>pdb|5U84|A</Hit_id>
+  <Hit_def>Chain A, Acid ceramidase [Balaenoptera acutorostrata] &gt;pdb|5U84|B Chain B, Acid ceramidase [Balaenoptera acutorostrata]</Hit_def>
+  <Hit_accession>5U84_A</Hit_accession>
+  <Hit_len>384</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>174.866</Hsp_bit-score>
+      <Hsp_score>442</Hsp_score>
+      <Hsp_evalue>1.33032e-50</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>36</Hsp_hit-from>
+      <Hsp_hit-to>381</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>114</Hsp_identity>
+      <Hsp_positive>182</Hsp_positive>
+      <Hsp_gaps>37</Hsp_gaps>
+      <Hsp_align-len>354</Hsp_align-len>
+      <Hsp_qseq>APRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVL--IGKVVLELERFLPQ-------PFTGEIRGMCDFMNLSLADCLLVNLAYESSVFCTSIVAQDSRGHIYHGRNLDYPFG-----NV----------LRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDER--DKGWWWENAIAALFRRHIP-VSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVM--SAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>VPWYTINLDLPPYKRW------HELMVDKAPALKVIVNYLKNMINAFEPSGKIVQLVDQKLPGLLGSFPGPFEEEMKGIAAVTEIPLGEIILFNIFYEFFTIATSIITEDKEGHLLHARNMD--FGVFLGWNVNNNTWVVTEELKPLTVNLDFQRNSKTVFKAAGFAGYVGMLTGFKPGLFSLTLNERFSTNGGFMGVIEWILGKKDAKWIGFIIRSVLENSTSYEEAKTILTKSKILAPAYFILGGSKSGEGCVITRDRVQSLDIYELDPKQGIWYVVQTNYDRWKNPFFLDNRRTPAKMCLNRTTQENISFATMYDVLSTKPVLNKLTVYTALIDVTKGQFETYLRDCPDPC</Hsp_hseq>
+      <Hsp_midline> P + ++LD  P  RW      ++L + +A   +VI + +   ++     GK+V  +++ LP        PF  E++G+     + L + +L N+ YE     TSI+ +D  GH+ H RN+D  FG     NV          L+ LTV++ F +N +  F    F GYVG+ TG  P  F+++ +ER    G +       L ++    + ++IR+ L  S ++E A   L K+ ++A  Y+I+GG+   EG VITR+R    DI+ LDP  G W+ V+TNYD WK     D+RRT A   LN T Q N+S   ++ +LS  PV N  T+YT ++  + G  + Y+    +P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>pdb|6MHM|B</Hit_id>
+  <Hit_def>Chain B, Acid ceramidase subunit beta [Homo sapiens] &gt;pdb|6MHM|D Chain D, Acid ceramidase subunit beta [Homo sapiens]</Hit_def>
+  <Hit_accession>6MHM_B</Hit_accession>
+  <Hit_len>253</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>164.081</Hsp_bit-score>
+      <Hsp_score>414</Hsp_score>
+      <Hsp_evalue>6.28833e-48</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>250</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>93</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>28</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYP-------------FGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDER---DKGW-----WWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVM--SAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>CTSIVAEDKKGHLIHGRNMDFGVFLGWNINNDTWVITEQLKPLTVNLDFQRNNKTVFKASSFAGYVGMLTGFKPGLFSLTLNERFSINGGYLGILEWILGKKDAMW-----IGFLTRTVLENSTSYEEAKNLLTKTKILAPAYFILGGNQSGEGCVITRDRKESLDVYELDAKQGRWYVVQTNYDRWKHPFFLDDRRTPAKMCLNRTSQENISFETMYDVLSTKPVLNKLTVYTTLIDVTKGQFETYLRDCPDPC</Hsp_hseq>
+      <Hsp_midline>CTSIVA+D +GH+ HGRN+D+                  L+ LTV++ F +N +  F  ++F GYVG+ TG  P  F+++ +ER   + G+     W      A++     + +L R  L  S ++E A   L KT ++A  Y+I+GG    EG VITR+R    D++ LD   G W+ V+TNYD WK     DDRRT A   LN T Q N+S E ++ +LS  PV N  T+YTT++  + G  + Y+    +P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>pdb|5U7Z|B</Hit_id>
+  <Hit_def>Chain B, Acid ceramidase [Homo sapiens] &gt;pdb|5U7Z|D Chain D, Acid ceramidase [Homo sapiens]</Hit_def>
+  <Hit_accession>5U7Z_B</Hit_accession>
+  <Hit_len>255</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>164.081</Hsp_bit-score>
+      <Hsp_score>414</Hsp_score>
+      <Hsp_evalue>6.72407e-48</Hsp_evalue>
+      <Hsp_query-from>126</Hsp_query-from>
+      <Hsp_query-to>357</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>252</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>93</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>28</Hsp_gaps>
+      <Hsp_align-len>255</Hsp_align-len>
+      <Hsp_qseq>CTSIVAQDSRGHIYHGRNLDYP-------------FGNVLRKLTVDVQFLKNGQIAFTGTTFIGYVGLWTGQSPHKFTVSGDER---DKGW-----WWENAIAALFRRHIPVSWLIRATLSESENFEAAVGKLAKTPLIADVYYIVGGTSPREGVVITRNRDGPADIWPLDPLNGAWFRVETNYDHWKPAPKEDDRRTSAIKALNATGQANLSLEALFQILSVVPVYNNFTIYTTVM--SAGSPDKYMTRIRNPS</Hsp_qseq>
+      <Hsp_hseq>CTSIVAEDKKGHLIHGRNMDFGVFLGWNINNDTWVITEQLKPLTVNLDFQRNNKTVFKASSFAGYVGMLTGFKPGLFSLTLNERFSINGGYLGILEWILGKKDAMW-----IGFLTRTVLENSTSYEEAKNLLTKTKILAPAYFILGGNQSGEGCVITRDRKESLDVYELDAKQGRWYVVQTNYDRWKHPFFLDDRRTPAKMCLNRTSQENISFETMYDVLSTKPVLNKLTVYTTLIDVTKGQFETYLRDCPDPC</Hsp_hseq>
+      <Hsp_midline>CTSIVA+D +GH+ HGRN+D+                  L+ LTV++ F +N +  F  ++F GYVG+ TG  P  F+++ +ER   + G+     W      A++     + +L R  L  S ++E A   L KT ++A  Y+I+GG    EG VITR+R    D++ LD   G W+ V+TNYD WK     DDRRT A   LN T Q N+S E ++ +LS  PV N  T+YTT++  + G  + Y+    +P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>pdb|6DXZ|A</Hit_id>
+  <Hit_def>Chain A, N-acylethanolamine acid amidase alpha-subunit [Oryctolagus cuniculus] &gt;pdb|6DY0|A Chain A, N-acylethanolamine acid amidase alpha-subunit [Oryctolagus cuniculus] &gt;pdb|6DY1|A Chain A, N-acylethanolamine acid amidase alpha-subunit [Oryctolagus cuniculus]</Hit_def>
+  <Hit_accession>6DXZ_A</Hit_accession>
+  <Hit_len>107</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>151.369</Hsp_bit-score>
+      <Hsp_score>381</Hsp_score>
+      <Hsp_evalue>5.33065e-45</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>125</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>107</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>80</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>97</Hsp_align-len>
+      <Hsp_qseq>SPPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_qseq>
+      <Hsp_hseq>STPGPPLFNVSLDVAPELRWLPVLRHYDVELVRAAVAQVIGDRVPKWVLALIEKGALKLERLLPPPFTAEIRGMCDFLNLSLADGLLVNLAYEYSAF</Hsp_hseq>
+      <Hsp_midline>S P  P FNVSLD  PELRWLPVLRHYD++LVRAA+AQVIGDRVPKWV  LI K  L+LER LP PFT EIRGMCDF+NLSLAD LLVNLAYE S F</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>pdb|6DY2|A</Hit_id>
+  <Hit_def>Chain A, N-acylethanolamine acid amidase alpha-subunit [Cavia porcellus] &gt;pdb|6DY2|C Chain C, N-acylethanolamine acid amidase alpha-subunit [Cavia porcellus]</Hit_def>
+  <Hit_accession>6DY2_A</Hit_accession>
+  <Hit_len>105</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>135.191</Hsp_bit-score>
+      <Hsp_score>339</Hsp_score>
+      <Hsp_evalue>1.13329e-38</Hsp_evalue>
+      <Hsp_query-from>31</Hsp_query-from>
+      <Hsp_query-to>125</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>105</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>63</Hsp_identity>
+      <Hsp_positive>78</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>95</Hsp_align-len>
+      <Hsp_qseq>PAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_qseq>
+      <Hsp_hseq>PAPPRVNVSLDAAPAARWLPVLRLFDPGLLRAAVARIVGDRVPKWVRDVIGKLVAEMESFLPQPYTEEIRGISDFLNLSLADGFIVNLAYEASAF</Hsp_hseq>
+      <Hsp_midline>PA PR NVSLD+ P  RWLPVLR +D  L+RAA+A+++GDRVPKWV  +IGK+V E+E FLPQP+T EIRG+ DF+NLSLAD  +VNLAYE+S F</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>pdb|6DXY|A</Hit_id>
+  <Hit_def>Chain A, N-acylethanolamine-hydrolyzing acid amidase subunit alpha [Mus musculus] &gt;pdb|6DXY|C Chain C, N-acylethanolamine-hydrolyzing acid amidase subunit alpha [Mus musculus]</Hit_def>
+  <Hit_accession>6DXY_A</Hit_accession>
+  <Hit_len>107</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>133.265</Hsp_bit-score>
+      <Hsp_score>334</Hsp_score>
+      <Hsp_evalue>6.32698e-38</Hsp_evalue>
+      <Hsp_query-from>30</Hsp_query-from>
+      <Hsp_query-to>125</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>107</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>62</Hsp_identity>
+      <Hsp_positive>77</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>96</Hsp_align-len>
+      <Hsp_qseq>PPAAPRFNVSLDSVPELRWLPVLRHYDLDLVRAAMAQVIGDRVPKWVHVLIGKVVLELERFLPQPFTGEIRGMCDFMNLSLADCLLVNLAYESSVF</Hsp_qseq>
+      <Hsp_hseq>PGTPPLFNVSLDVAPEQRWLPMLRHYDPDFLRTAVAQVIGDRVPQWVLGMVGEIVSKVESFLPQPFTDEIRSICDSLSLSLADGILVNLAYEASAF</Hsp_hseq>
+      <Hsp_midline>P   P FNVSLD  PE RWLP+LRHYD D +R A+AQVIGDRVP+WV  ++G++V ++E FLPQPFT EIR +CD ++LSLAD +LVNLAYE+S F</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>109</Statistics_hsp-len>
+      <Statistics_eff-space>7426417250</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

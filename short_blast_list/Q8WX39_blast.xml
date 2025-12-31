@@ -1,0 +1,2086 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|Q8WX39|LCN9_HUMAN Epididymal-specific lipocalin-9 OS=Homo sapiens OX=9606 GN=LCN9 PE=1 SV=3</BlastOutput_query-def>
+  <BlastOutput_query-len>176</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|Q8WX39|LCN9_HUMAN Epididymal-specific lipocalin-9 OS=Homo sapiens OX=9606 GN=LCN9 PE=1 SV=3</Iteration_query-def>
+  <Iteration_query-len>176</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|5NGH|A</Hit_id>
+  <Hit_def>Chain A, Odorant Binding Protein 3 [Ailuropoda melanoleuca]</Hit_def>
+  <Hit_accession>5NGH_A</Hit_accession>
+  <Hit_len>168</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>125.561</Hsp_bit-score>
+      <Hsp_score>314</Hsp_score>
+      <Hsp_evalue>1.81675e-36</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>159</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>91</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>153</Hsp_align-len>
+      <Hsp_qseq>MQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLAL---------------YETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>VRRNFDVSKISGYWYSVLLASDVREKTEENSSMRVFVNHIEVLSNSSLLFNMHIKVDGKCTEIALVSDKTEKDGEYSVEYDGYNVFRIVETDYTDYIIFHLVNFKEKDSFQMMELSAREPDTSEEVRKRFVEYCQKHGIVKENIFDLTEVDRC</Hsp_hseq>
+      <Hsp_midline>++RN++V+++SG WYS+ +ASD   + +EN  +RVFV +IE L N SL+F+    V G+C  + +V +KTEK+GEYS+ Y+G N   + ETDY  +I FHL NF+       + L                E C+K+G+  +NI DLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|8AEJ|A</Hit_id>
+  <Hit_def>Chain A, Lipocalin Can f 6.0101 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8AEJ_A</Hit_accession>
+  <Hit_len>188</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>120.553</Hsp_bit-score>
+      <Hsp_score>301</Hsp_score>
+      <Hsp_evalue>3.49438e-34</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>173</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>62</Hsp_identity>
+      <Hsp_positive>91</Hsp_positive>
+      <Hsp_gaps>19</Hsp_gaps>
+      <Hsp_align-len>162</Hsp_align-len>
+      <Hsp_qseq>DPH----TVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>DPHEEENDVVKGNFDISKISGDWYSILLASDIKEKIEENGSMRVFVKDIEVLSNSSLIFTMHTKVNGKCTKISLICNKTEKDGEYDVVHDGYNLFRIIETAYEDYIIFHLNNVNQEQEFQLMELYGRKPDVSPKVKEKFVRYCQGMEIPKENILDLTQVDRC</Hsp_hseq>
+      <Hsp_midline>DPH     V++ N++++++SG WYSI +ASD   +I+ENG +RVFV++IE L N SLIF     V G+C  + ++C KTEK+GEY + ++G N   + ET Y  +I FHL N     E   + LY                 C+   +  +NI+DLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|3KFF|A</Hit_id>
+  <Hit_def>Chain A, Major urinary protein 4 [Mus musculus] &gt;pdb|3KFG|A Chain A, Major urinary protein 4 [Mus musculus] &gt;pdb|3KFH|A Chain A, Major urinary protein 4 [Mus musculus] &gt;pdb|3KFI|A Chain A, Major urinary protein 4 [Mus musculus]</Hit_def>
+  <Hit_accession>3KFF_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>117.857</Hsp_bit-score>
+      <Hsp_score>294</Hsp_score>
+      <Hsp_evalue>1.78083e-33</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>157</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>62</Hsp_identity>
+      <Hsp_positive>93</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>155</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>TSKGQNLNVEKINGEWFSILLASDKREKIEEHGSMRVFVEHIHVLEN-SLAFKFHTVIDGECSEIFLVADKTEKAGEYSVMYDGFNTFTILKTDYDNYIMFHLINEKDGKTFQLMELYGRKADLNSDIKEKFVKLCEEHGIIKENIIDLTKTNRC</Hsp_hseq>
+      <Hsp_midline>T   +N NV +++G W+SI +ASD   +I+E+G +RVFV +I  L+N SL F F  ++ GEC  + +V +KTEK GEYS+ Y+G NT  + +TDY  +I FHL N ++G     + LY               + CE++G+  +NIIDLT  + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|5X7Y|A</Hit_id>
+  <Hit_def>Chain A, Lipocalin-Can f 6 allergen [Canis lupus familiaris] &gt;pdb|5X7Y|B Chain B, Lipocalin-Can f 6 allergen [Canis lupus familiaris] &gt;pdb|5X7Y|C Chain C, Lipocalin-Can f 6 allergen [Canis lupus familiaris] &gt;pdb|5X7Y|D Chain D, Lipocalin-Can f 6 allergen [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>5X7Y_A</Hit_accession>
+  <Hit_len>177</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>118.242</Hsp_bit-score>
+      <Hsp_score>295</Hsp_score>
+      <Hsp_evalue>2.24933e-33</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>162</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>59</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>158</Hsp_align-len>
+      <Hsp_qseq>DPHTVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>EENDVVKGNFDISKISGDWYSILLASDIKEKIEENGSMRVFVKDIEVLSNSSLIFTMHTKVNGKCTKISLICNKTEKDGEYDVVHDGYNLFRIIETAYEDYIIFHLNNVNQEQEFQLMELYGRKPDVSPKVKEKFVRYCQGMEIPKENILDLTQVDRC</Hsp_hseq>
+      <Hsp_midline>+ + V++ N++++++SG WYSI +ASD   +I+ENG +RVFV++IE L N SLIF     V G+C  + ++C KTEK+GEY + ++G N   + ET Y  +I FHL N     E   + LY                 C+   +  +NI+DLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|6NRE|A</Hit_id>
+  <Hit_def>Chain A, Lipocalin-Can f 6 allergen [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>6NRE_A</Hit_accession>
+  <Hit_len>181</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>117.857</Hsp_bit-score>
+      <Hsp_score>294</Hsp_score>
+      <Hsp_evalue>2.67816e-33</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>160</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>59</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>158</Hsp_align-len>
+      <Hsp_qseq>DPHTVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>EENDVVKGNFDISKISGDWYSILLASDIKEKIEENGSMRVFVKDIEVLSNSSLIFTMHTKVNGKCTKISLICNKTEKDGEYDVVHDGYNLFRIIETAYEDYIIFHLNNVNQEQEFQLMELYGRKPDVSPKVKEKFVRYCQGMEIPKENILDLTQVDRC</Hsp_hseq>
+      <Hsp_midline>+ + V++ N++++++SG WYSI +ASD   +I+ENG +RVFV++IE L N SLIF     V G+C  + ++C KTEK+GEY + ++G N   + ET Y  +I FHL N     E   + LY                 C+   +  +NI+DLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>pdb|2L9C|A</Hit_id>
+  <Hit_def>Chain A, Darcin [Mus musculus]</Hit_def>
+  <Hit_accession>2L9C_A</Hit_accession>
+  <Hit_len>176</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>115.546</Hsp_bit-score>
+      <Hsp_score>288</Hsp_score>
+      <Hsp_evalue>2.05298e-32</Hsp_evalue>
+      <Hsp_query-from>24</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>171</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>59</Hsp_identity>
+      <Hsp_positive>91</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>153</Hsp_align-len>
+      <Hsp_qseq>MQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>MERNFNVEKINGEWYTIMLATDKREKIEEHGSMRVFVEYIHVLEN-SLALKFHIIINEECSEIFLVADKTEKAGEYSVTYDGSNTFTILKTDYDNYIMIHLINKKDGETFQLMELYGREPDLSSDIKEKFAQLSEEHGIVRENIIDLTNANRC</Hsp_hseq>
+      <Hsp_midline>M+RN+NV +++G WY+I +A+D   +I+E+G +RVFV  I  L+N SL   F  ++  EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  +I  HL N ++G     + LY               +  E++G+  +NIIDLTN + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>pdb|2A2G|A</Hit_id>
+  <Hit_def>Chain A, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2G|B Chain B, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2G|C Chain C, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2G|D Chain D, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2U|A Chain A, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2U|B Chain B, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2U|C Chain C, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus] &gt;pdb|2A2U|D Chain D, PROTEIN (ALPHA-2U-GLOBULIN) [Rattus norvegicus]</Hit_def>
+  <Hit_accession>2A2G_A</Hit_accession>
+  <Hit_len>181</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>110.923</Hsp_bit-score>
+      <Hsp_score>276</Hsp_score>
+      <Hsp_evalue>1.36293e-30</Hsp_evalue>
+      <Hsp_query-from>27</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>28</Hsp_hit-from>
+      <Hsp_hit-to>176</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>59</Hsp_identity>
+      <Hsp_positive>89</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>150</Hsp_align-len>
+      <Hsp_qseq>NYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>NLDVAKLNGDWFSIVVASNKREKIEENGSMRVFMQHIDVLEN-SLGFKFRIKENGECRELYLVAYKTPEDGEYFVEYDGGNTFTILKTDYDRYVMFHLINFKNGETFQLMVLYGRTKDLSSDIKEKFAKLCEAHGITRDNIIDLTKTDRC</Hsp_hseq>
+      <Hsp_midline>N +VA+++G W+SI +AS+   +I+ENG +RVF+++I+ L+N SL F F     GEC  + +V  KT ++GEY + Y+G NT  + +TDY  ++ FHL NF+NG     + LY               + CE +G+   NIIDLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>pdb|2LB6|A</Hit_id>
+  <Hit_def>Chain A, Major urinary protein 6 [Mus musculus]</Hit_def>
+  <Hit_accession>2LB6_A</Hit_accession>
+  <Hit_len>176</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>110.153</Hsp_bit-score>
+      <Hsp_score>274</Hsp_score>
+      <Hsp_evalue>2.45839e-30</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>171</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>56</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQIHVLEN-SLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I  L+N SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>pdb|1MUP|A</Hit_id>
+  <Hit_def>Chain A, MAJOR URINARY PROTEIN [Mus musculus]</Hit_def>
+  <Hit_accession>1MUP_A</Hit_accession>
+  <Hit_len>166</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>109.768</Hsp_bit-score>
+      <Hsp_score>273</Hsp_score>
+      <Hsp_evalue>2.54052e-30</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>161</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>56</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQIHVLEN-SLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I  L+N SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>pdb|1DF3|A</Hit_id>
+  <Hit_def>Chain A, MAJOR URINARY PROTEIN [Mus musculus] &gt;pdb|1JV4|A Chain A, Major urinary protein 2 [Mus musculus]</Hit_def>
+  <Hit_accession>1DF3_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>109.768</Hsp_bit-score>
+      <Hsp_score>273</Hsp_score>
+      <Hsp_evalue>2.7079e-30</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>157</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>89</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQI-HVLEKSLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I H+   SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>pdb|1I04|A</Hit_id>
+  <Hit_def>Chain A, MAJOR URINARY PROTEIN I [Mus musculus] &gt;pdb|1I05|A Chain A, MAJOR URINARY PROTEIN I [Mus musculus] &gt;pdb|1I06|A Chain A, MAJOR URINARY PROTEIN I [Mus musculus]</Hit_def>
+  <Hit_accession>1I04_A</Hit_accession>
+  <Hit_len>180</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>110.153</Hsp_bit-score>
+      <Hsp_score>274</Hsp_score>
+      <Hsp_evalue>2.73439e-30</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>26</Hsp_hit-from>
+      <Hsp_hit-to>175</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>56</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQIHVLEN-SLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I  L+N SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>pdb|1QY0|A</Hit_id>
+  <Hit_def>Chain A, Major urinary protein [Mus musculus] &gt;pdb|1QY1|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1QY2|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZND|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZNE|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZNG|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZNH|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZNK|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|1ZNL|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|2DM5|A Chain A, Major Urinary Protein [Mus musculus] &gt;pdb|2OZQ|A Chain A, Novel member of the major urinary protein (Mup) gene family [Mus musculus]</Hit_def>
+  <Hit_accession>1QY0_A</Hit_accession>
+  <Hit_len>174</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>109.383</Hsp_bit-score>
+      <Hsp_score>272</Hsp_score>
+      <Hsp_evalue>4.35813e-30</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>169</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>89</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQI-HVLEKSLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I H+   SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>pdb|1YP6|A</Hit_id>
+  <Hit_def>Chain A, MAJOR URINARY PROTEIN 1 [Mus musculus] &gt;pdb|1YP7|A Chain A, MAJOR URINARY PROTEIN 1 [Mus musculus]</Hit_def>
+  <Hit_accession>1YP6_A</Hit_accession>
+  <Hit_len>174</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>108.227</Hsp_bit-score>
+      <Hsp_score>269</Hsp_score>
+      <Hsp_evalue>1.24127e-29</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>169</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>54</Hsp_identity>
+      <Hsp_positive>89</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQI-HVLEKSLVLKFHTVRDEECSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLFGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I H+   SL+  F  +   EC  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + L+               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>pdb|3ZQ3|A</Hit_id>
+  <Hit_def>Chain A, OBP3 PROTEIN [Rattus norvegicus] &gt;pdb|3ZQ3|B Chain B, OBP3 PROTEIN [Rattus norvegicus] &gt;pdb|3ZQ3|C Chain C, OBP3 PROTEIN [Rattus norvegicus] &gt;pdb|3ZQ3|D Chain D, OBP3 PROTEIN [Rattus norvegicus]</Hit_def>
+  <Hit_accession>3ZQ3_A</Hit_accession>
+  <Hit_len>173</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>106.301</Hsp_bit-score>
+      <Hsp_score>264</Hsp_score>
+      <Hsp_evalue>8.06677e-29</Hsp_evalue>
+      <Hsp_query-from>27</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>170</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>58</Hsp_identity>
+      <Hsp_positive>85</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>150</Hsp_align-len>
+      <Hsp_qseq>NYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>NLDVDKLNGDWFSIVVASDKREKIEENGSMRVFVQHIDVLEN-SLGFTFRIKENGVCTEFSLVADKTAKDGEYFVEYDGENTFTILKTDYDNYVMFHLVNVNNGETFQLMELYGRTKDLSSDIKEKFAKLCVAHGITRDNIIDLTKTDRC</Hsp_hseq>
+      <Hsp_midline>N +V +++G W+SI +ASD   +I+ENG +RVFV++I+ L+N SL F F     G C    +V +KT K+GEY + Y+G+NT  + +TDY  ++ FHL N  NG     + LY               + C  +G+   NIIDLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>pdb|1EW3|A</Hit_id>
+  <Hit_def>Chain A, ALLERGEN EQU C 1 [Equus caballus]</Hit_def>
+  <Hit_accession>1EW3_A</Hit_accession>
+  <Hit_len>159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>105.531</Hsp_bit-score>
+      <Hsp_score>262</Hsp_score>
+      <Hsp_evalue>1.02621e-28</Hsp_evalue>
+      <Hsp_query-from>23</Hsp_query-from>
+      <Hsp_query-to>162</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>155</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>58</Hsp_identity>
+      <Hsp_positive>85</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>155</Hsp_align-len>
+      <Hsp_qseq>VMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPCY</Hsp_qseq>
+      <Hsp_hseq>VAIRNFDISKISGEWYSIFLASDVKEKIEENGSMRVFVDVIRALDNSSLYAEYQTKVNGECTEFPMVFDKTEEDGVYSLNYDGYNVFRISEFENDEHIILYLVNFDKDRPFQLFEFYAREPDVSPEIKEEFVKIVQKRGIVKENIIDLTKIDRCF</Hsp_hseq>
+      <Hsp_midline>V  RN++++++SG WYSIF+ASD   +I+ENG +RVFV  I  L N SL  +++  V GEC    +V +KTE++G YS+NY+G N   +SE +    I  +L NF           Y               +  +K G+  +NIIDLT  D C+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>pdb|1GM6|A</Hit_id>
+  <Hit_def>Chain A, SALIVARY LIPOCALIN [Sus scrofa]</Hit_def>
+  <Hit_accession>1GM6_A</Hit_accession>
+  <Hit_len>175</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>104.76</Hsp_bit-score>
+      <Hsp_score>260</Hsp_score>
+      <Hsp_evalue>3.84318e-28</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>162</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>161</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>57</Hsp_identity>
+      <Hsp_positive>86</Hsp_positive>
+      <Hsp_gaps>18</Hsp_gaps>
+      <Hsp_align-len>158</Hsp_align-len>
+      <Hsp_qseq>HTVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY----------------ETCEKYGLGSQNIIDLTNKDPCY</Hsp_qseq>
+      <Hsp_hseq>QDVVTSNFDASKIAGEWYSILLASDAKENIEENGSMRVFVEHIRVLDNSSLAFKFQRKVNGECTDFYAVCDKV-GDGVYTVAYYGENKFRLLEVNYSDYVILHLVDV-NGDKTFQLMEFYGRKPDVEPKLKDKFVEICQQYGIIKENIIDLTKIDRCF</Hsp_hseq>
+      <Hsp_midline>  V+  N++ ++++G WYSI +ASD    I+ENG +RVFV +I  L N SL F F+  V GEC     VC+K   +G Y++ Y G+N   + E +Y  ++  HL +  NG +T  L  +                E C++YG+  +NIIDLT  D C+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>pdb|2NND|A</Hit_id>
+  <Hit_def>Chain A, Major urinary protein 2 [Mus musculus] &gt;pdb|2NNE|A Chain A, Major urinary protein 2 [Mus musculus]</Hit_def>
+  <Hit_accession>2NND_A</Hit_accession>
+  <Hit_len>178</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>103.99</Hsp_bit-score>
+      <Hsp_score>258</Hsp_score>
+      <Hsp_evalue>7.5107e-28</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>173</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>90</Hsp_positive>
+      <Hsp_gaps>20</Hsp_gaps>
+      <Hsp_align-len>155</Hsp_align-len>
+      <Hsp_qseq>RNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQ----GECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>RNFNVEKINGEWHTIILASDKREKIEDNGNFRLFLEQI-HVLEKSLVLKFHGRVRLLNNWDCSELSMVADKTEKAGEYSVTYDGFNTFTIPKTDYDNFLMAHLINEKDGETFQLMGLYGREPDLSSDIKERFAQLCEEHGILRENIIDLSNANRC</Hsp_hseq>
+      <Hsp_midline>RN+NV +++G W++I +ASD   +I++NG+ R+F+  I H+   SL+  F   V+     +C  + +V +KTEK GEYS+ Y+G NT  + +TDY  F+  HL N ++G     + LY               + CE++G+  +NIIDL+N + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>pdb|8AMC|A</Hit_id>
+  <Hit_def>Chain A, Allergen Fel d 4 [Felis catus] &gt;pdb|8AMC|B Chain B, Allergen Fel d 4 [Felis catus] &gt;pdb|8AMC|C Chain C, Allergen Fel d 4 [Felis catus] &gt;pdb|8AMC|D Chain D, Allergen Fel d 4 [Felis catus]</Hit_def>
+  <Hit_accession>8AMC_A</Hit_accession>
+  <Hit_len>193</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>97.0561</Hsp_bit-score>
+      <Hsp_score>240</Hsp_score>
+      <Hsp_evalue>5.11041e-25</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>24</Hsp_hit-from>
+      <Hsp_hit-to>178</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>87</Hsp_positive>
+      <Hsp_gaps>18</Hsp_gaps>
+      <Hsp_align-len>158</Hsp_align-len>
+      <Hsp_qseq>DPHTVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>EEENVVRSNIDISKISGEWYSILLASDVKEKIEENGSMRVFVEHIKALDNSSLSFVFHTKENGKCTEIFLVADKT-KDGVYTVVYDGYNVFSIVETVYDEYILLHLLNFDKTRPFQLVEFYAREPDVSQKLKEKFVKYCQEHGI--VNILDLTEVDRC</Hsp_hseq>
+      <Hsp_midline>+   V++ N +++++SG WYSI +ASD   +I+ENG +RVFV +I+ L N SL F F     G+C  + +V +KT K+G Y++ Y+G N  ++ ET Y  +I  HL NF        +  Y               + C+++G+   NI+DLT  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>pdb|7BF8|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7BF8|BBB Chain BBB, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7BF8_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>66.2402</Hsp_bit-score>
+      <Hsp_score>160</Hsp_score>
+      <Hsp_evalue>1.38074e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEFLLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L F  +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>pdb|6QPD|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6QPD_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>66.2402</Hsp_bit-score>
+      <Hsp_score>160</Hsp_score>
+      <Hsp_evalue>1.43982e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEFLLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L F  +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>pdb|6QPE|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6RWP|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|7BF7|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7ZA0|AAA Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6QPE_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>65.855</Hsp_bit-score>
+      <Hsp_score>159</Hsp_score>
+      <Hsp_evalue>1.85124e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILFQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L   F+    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>pdb|1YUP|A</Hit_id>
+  <Hit_def>Chain A, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|B Chain B, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|C Chain C, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|D Chain D, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|E Chain E, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|F Chain F, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|G Chain G, beta-lactoglobulin [Rangifer tarandus] &gt;pdb|1YUP|H Chain H, beta-lactoglobulin [Rangifer tarandus]</Hit_def>
+  <Hit_accession>1YUP_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>64.6994</Hsp_bit-score>
+      <Hsp_score>156</Hsp_score>
+      <Hsp_evalue>5.05353e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKDLDVQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPGGDLEILLQKWENGKCAQKKIIAEKTEIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   ++ +V +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    G+C    ++ EKTE    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>pdb|6RWR|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6RYT|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6RYT|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|7BF9|AAA Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6RWR_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>64.6994</Hsp_bit-score>
+      <Hsp_score>156</Hsp_score>
+      <Hsp_evalue>5.16027e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCLEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F L+N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>pdb|5NUJ|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5NUJ_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>64.3142</Hsp_bit-score>
+      <Hsp_score>155</Hsp_score>
+      <Hsp_evalue>8.51988e-13</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPARVYVEELKPTPEGDLEFLLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L F  +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>pdb|5HTD|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5HTE|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6QI6|A Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5HTD_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.07194e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>pdb|4OMW|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Capra hircus] &gt;pdb|4OMW|B Chain B, Beta-lactoglobulin [Capra hircus] &gt;pdb|4OMW|C Chain C, Beta-lactoglobulin [Capra hircus] &gt;pdb|4OMW|D Chain D, Beta-lactoglobulin [Capra hircus] &gt;pdb|4OMX|A Chain A, beta-lactoglobulin [Capra hircus] &gt;pdb|4TLJ|A Chain A, Beta-lactoglobulin [Capra hircus] &gt;pdb|4TLJ|B Chain B, Beta-lactoglobulin [Capra hircus] &gt;pdb|4Y0S|A Chain A, Beta-lactoglobulin [Capra hircus]</Hit_def>
+  <Hit_accession>4OMW_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.12936e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGNLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G+L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>pdb|1B0O|A</Hit_id>
+  <Hit_def>Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|1B8E|A Chain A, PROTEIN (BETA-LACTOGLOBULIN) [Bos taurus] &gt;pdb|1BSQ|A Chain A, PROTEIN (BETA-LACTOGLOBULIN) [Bos taurus] &gt;pdb|1GX8|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|1GX9|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|1GXA|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|2GJ5|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|2R56|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|2R56|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|3NPO|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3NQ3|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3NQ9|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3UEU|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3UEV|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3UEW|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3UEX|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4DQ3|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4DQ4|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4GNY|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4IB9|A Chain A, beta-lactoglobulin [Bos taurus] &gt;pdb|4IBA|A Chain A, beta-lactoglobulin [Bos taurus] &gt;pdb|4LZU|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4LZV|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4Y0P|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4Y0Q|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4Y0R|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5IO5|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5IO7|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5LKE|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5LKF|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5Y5C|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5Y5C|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|6GE7|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6GF9|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6GFS|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6GHH|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6T42|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|6ZSR|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|6ZSR|BBB Chain BBB, Beta-lactoglobulin [Bos taurus] &gt;pdb|7KOT|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|7KP5|AA1 Chain AA1, Beta-lactoglobulin [Bos taurus] &gt;pdb|7KP5|BA1 Chain BA1, Beta-lactoglobulin [Bos taurus] &gt;pdb|7NQB|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7NQB|BBB Chain BBB, Beta-lactoglobulin [Bos taurus] &gt;pdb|7WQL|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|7WQL|B Chain B, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>1B0O_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.14121e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>pdb|3PH5|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3PH5|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|3PH6|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|3PH6|B Chain B, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>3PH5_A</Hit_accession>
+  <Hit_len>161</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.15516e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>108</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>pdb|5K06|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5K06_A</Hit_accession>
+  <Hit_len>163</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.20015e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>110</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>pdb|3KZA|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [synthetic construct] &gt;pdb|3KZA|B Chain B, Beta-lactoglobulin [synthetic construct]</Hit_def>
+  <Hit_accession>3KZA_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.24056e-12</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>32</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>108</Hsp_align-len>
+      <Hsp_qseq>PHTVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>PQTM--QDLDLQEVAGTWYSLAMAASDISLLDSESAPLRVYVEELKPTPEGDLEILLQKWENKGCAQKKIIAEKTESPAEFKIDALDENKVLVLDTDYKNYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>P T+  ++ ++  V+G WYS+ MA+ D++ +  E+  LRV+V  ++    G L    +      C    ++ EKTE   E+ I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>pdb|1BEB|A</Hit_id>
+  <Hit_def>Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|1BEB|B Chain B, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|6ZSQ|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|6ZSQ|BBB Chain BBB, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>1BEB_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.25358e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>pdb|4CK4|A</Hit_id>
+  <Hit_def>Chain A, BETA_LACTOGLOBULIN-1/B [Ovis aries] &gt;pdb|4CK4|B Chain B, BETA_LACTOGLOBULIN-1/B [Ovis aries] &gt;pdb|4NLI|A Chain A, Beta-lactoglobulin-1/B [Ovis aries] &gt;pdb|4NLJ|A Chain A, Beta-lactoglobulin-1/B [Ovis aries] &gt;pdb|4NLJ|B Chain B, Beta-lactoglobulin-1/B [Ovis aries] &gt;pdb|6T44|AAA Chain AAA, Beta-lactoglobulin-1/B [Ovis aries] &gt;pdb|6T44|BBB Chain BBB, Beta-lactoglobulin-1/B [Ovis aries]</Hit_def>
+  <Hit_accession>4CK4_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.307e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>59</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGNLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G+L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>pdb|6NKQ|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6NKQ|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|6NKQ|C Chain C, Beta-lactoglobulin [Bos taurus] &gt;pdb|6NKQ|D Chain D, Beta-lactoglobulin [Bos taurus] &gt;pdb|6NKQ|E Chain E, Beta-lactoglobulin [Bos taurus] &gt;pdb|6NKQ|F Chain F, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6NKQ_A</Hit_accession>
+  <Hit_len>178</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.929</Hsp_bit-score>
+      <Hsp_score>154</Hsp_score>
+      <Hsp_evalue>1.5935e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>125</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>pdb|7ZCD|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7ZLF|AAA Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7ZCD_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.5438</Hsp_bit-score>
+      <Hsp_score>153</Hsp_score>
+      <Hsp_evalue>1.71414e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPYRVYVEELKPTPEGDLEILFQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L   F+    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>pdb|5NUK|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q18|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q18|BBB Chain BBB, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2N|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2N|BBB Chain BBB, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5NUK_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.5438</Hsp_bit-score>
+      <Hsp_score>153</Hsp_score>
+      <Hsp_evalue>1.86325e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPARVYVEELKPTPEGDLEFLLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCFEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L F  +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F  +N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>pdb|7LWC|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Capra hircus] &gt;pdb|7LWC|B Chain B, Beta-lactoglobulin [Capra hircus]</Hit_def>
+  <Hit_accession>7LWC_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.1586</Hsp_bit-score>
+      <Hsp_score>152</Hsp_score>
+      <Hsp_evalue>2.5472e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>58</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGNLEILLAKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G+L         GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>pdb|7Q17|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q19|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2O|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2O|BBB Chain BBB, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2P|AAA Chain AAA, Beta-lactoglobulin [Bos taurus] &gt;pdb|7Q2P|BBB Chain BBB, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7Q17_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>62.7734</Hsp_bit-score>
+      <Hsp_score>151</Hsp_score>
+      <Hsp_evalue>3.0407e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPARVYVEELKPTPEGDLEFLLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCWEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L F  +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F  +N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>pdb|6RWQ|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|6XVE|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|7BGX|AAA Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6RWQ_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>62.003</Hsp_bit-score>
+      <Hsp_score>149</Hsp_score>
+      <Hsp_evalue>6.23532e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLLCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++   ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>pdb|7BH0|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7BH0_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.6178</Hsp_bit-score>
+      <Hsp_score>148</Hsp_score>
+      <Hsp_evalue>9.54909e-12</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPYRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>pdb|7BGZ|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7BGZ_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.2326</Hsp_bit-score>
+      <Hsp_score>147</Hsp_score>
+      <Hsp_evalue>1.10441e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPKRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>pdb|6QI7|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>6QI7_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.2326</Hsp_bit-score>
+      <Hsp_score>147</Hsp_score>
+      <Hsp_evalue>1.10441e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPYRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>pdb|7Z9Z|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7Z9Z_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.2326</Hsp_bit-score>
+      <Hsp_score>147</Hsp_score>
+      <Hsp_evalue>1.16328e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPYRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>pdb|1UZ2|X</Hit_id>
+  <Hit_def>Chain X, BETA-LACTOGLOBULIN [Bos taurus]</Hit_def>
+  <Hit_accession>1UZ2_X</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.2326</Hsp_bit-score>
+      <Hsp_score>147</Hsp_score>
+      <Hsp_evalue>1.40237e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENDECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +     EC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>pdb|1CJ5|A</Hit_id>
+  <Hit_def>Chain A, BETA-LACTOGLOBULIN A [Bos taurus] &gt;pdb|1DV9|A Chain A, BETA-LACTOGLOBULIN [Bos taurus]</Hit_def>
+  <Hit_accession>1CJ5_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>60.8474</Hsp_bit-score>
+      <Hsp_score>146</Hsp_score>
+      <Hsp_evalue>1.44673e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENDECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +     EC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>pdb|1BSO|A</Hit_id>
+  <Hit_def>Chain A, PROTEIN (BOVINE BETA-LACTOGLOBULIN A) [Bos taurus] &gt;pdb|1BSY|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|1QG5|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|2AKQ|A Chain A, Beta-lactoglobulin variant A [Bos taurus] &gt;pdb|2AKQ|B Chain B, Beta-lactoglobulin variant A [Bos taurus] &gt;pdb|2AKQ|C Chain C, Beta-lactoglobulin variant A [Bos taurus] &gt;pdb|2AKQ|D Chain D, Beta-lactoglobulin variant A [Bos taurus] &gt;pdb|2BLG|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|2Q2M|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|2Q2P|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|2Q39|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|2Q39|B Chain B, Beta-lactoglobulin [Bos taurus] &gt;pdb|3BLG|A Chain A, BETA-LACTOGLOBULIN [Bos taurus] &gt;pdb|4IB6|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|4IB7|A Chain A, beta-lactoglobulin [Bos taurus] &gt;pdb|4IB8|A Chain A, beta-lactoglobulin [Bos taurus] &gt;pdb|4KII|A Chain A, Beta-lactoglobulin [Bos taurus] &gt;pdb|5IO6|A Chain A, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|6FXB|A Chain A, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|6FXB|B Chain B, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|6FXB|C Chain C, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|6FXB|D Chain D, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|7ER3|A Chain A, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|7ER3|B Chain B, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|7ER3|C Chain C, Major allergen beta-lactoglobulin [Bos taurus] &gt;pdb|7ER3|D Chain D, Major allergen beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>1BSO_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>60.8474</Hsp_bit-score>
+      <Hsp_score>146</Hsp_score>
+      <Hsp_evalue>1.47709e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENDECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLFCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +     EC    ++ EKT+    + I+   +N V V +TDY+ ++ F ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>pdb|7BGA|AAA</Hit_id>
+  <Hit_def>Chain AAA, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>7BGA_AAA</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>60.8474</Hsp_bit-score>
+      <Hsp_score>146</Hsp_score>
+      <Hsp_evalue>1.4925e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPLRVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLACMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++  LRV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++   ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>pdb|5NUM|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5NUM_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>59.6918</Hsp_bit-score>
+      <Hsp_score>143</Hsp_score>
+      <Hsp_evalue>3.95584e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>56</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPARVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLLCMEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++   ++N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>pdb|5NUN|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Bos taurus]</Hit_def>
+  <Hit_accession>5NUN_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>58.9214</Hsp_bit-score>
+      <Hsp_score>141</Hsp_score>
+      <Hsp_evalue>9.43471e-11</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>55</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRI-KENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>TQTMKGLDIQKVAGTWYSLAMAASDISLLDAQSAPARVYVEELKPTPEGDLEILLQKWENGECAQKKIIAEKTKIPAVFKIDALNENKVLVLDTDYKKYLLLCFEN</Hsp_hseq>
+      <Hsp_midline>T   +  ++ +V+G WYS+ MA+ D++ +  ++   RV+V  ++    G L    +    GEC    ++ EKT+    + I+   +N V V +TDY+ ++    +N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>pdb|8AEI|A</Hit_id>
+  <Hit_def>Chain A, Minor allergen Can f 2 [Canis lupus familiaris] &gt;pdb|8AEI|B Chain B, Minor allergen Can f 2 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8AEI_A</Hit_accession>
+  <Hit_len>175</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>57.7658</Hsp_bit-score>
+      <Hsp_score>138</Hsp_score>
+      <Hsp_evalue>2.8954e-10</Hsp_evalue>
+      <Hsp_query-from>30</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>170</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>69</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>147</Hsp_align-len>
+      <Hsp_qseq>VARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTET---HTL------------ALYETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>LEELSGRWHSVALASNKSDLIKPWGHFRVFIHSMS-AKDGNLHGDILIPQDGQCEKVSLTAFKTATSNKFDLEYWGHNDLYLAEVDPKSYLILYMINQYNDDTSLVAHLMVRDLSRQQDFLPAFESVCEDIGLHKDQIVVLSDDDRC</Hsp_hseq>
+      <Hsp_midline>+  +SG W+S+ +AS+  + IK  G  RVF+ ++   K+G+L  D      G+C  V +   KT  + ++ + Y G N + ++E D + ++  ++ N  N   +   H +            A    CE  GL    I+ L++ D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>pdb|3L4R|A</Hit_id>
+  <Hit_def>Chain A, Minor allergen Can f 2 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>3L4R_A</Hit_accession>
+  <Hit_len>170</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>57.7658</Hsp_bit-score>
+      <Hsp_score>138</Hsp_score>
+      <Hsp_evalue>2.90336e-10</Hsp_evalue>
+      <Hsp_query-from>30</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>157</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>69</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>147</Hsp_align-len>
+      <Hsp_qseq>VARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTET---HTL------------ALYETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>LEELSGRWHSVALASNKSDLIKPWGHFRVFIHSMS-AKDGNLHGDILIPQDGQCEKVSLTAFKTATSNKFDLEYWGHNDLYLAEVDPKSYLILYMINQYNDDTSLVAHLMVRDLSRQQDFLPAFESVCEDIGLHKDQIVVLSDDDRC</Hsp_hseq>
+      <Hsp_midline>+  +SG W+S+ +AS+  + IK  G  RVF+ ++   K+G+L  D      G+C  V +   KT  + ++ + Y G N + ++E D + ++  ++ N  N   +   H +            A    CE  GL    I+ L++ D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>pdb|2R73|A</Hit_id>
+  <Hit_def>Chain A, Trichosurin [Trichosurus vulpecula] &gt;pdb|2R73|B Chain B, Trichosurin [Trichosurus vulpecula] &gt;pdb|2R73|C Chain C, Trichosurin [Trichosurus vulpecula] &gt;pdb|2R73|D Chain D, Trichosurin [Trichosurus vulpecula] &gt;pdb|2R74|A Chain A, Trichosurin [Trichosurus vulpecula] &gt;pdb|2R74|B Chain B, Trichosurin [Trichosurus vulpecula] &gt;pdb|2RA6|A Chain A, Trichosurin [Trichosurus vulpecula] &gt;pdb|2RA6|B Chain B, Trichosurin [Trichosurus vulpecula] &gt;pdb|2RA6|C Chain C, Trichosurin [Trichosurus vulpecula] &gt;pdb|2RA6|D Chain D, Trichosurin [Trichosurus vulpecula]</Hit_def>
+  <Hit_accession>2R73_A</Hit_accession>
+  <Hit_len>166</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>51.6026</Hsp_bit-score>
+      <Hsp_score>122</Hsp_score>
+      <Hsp_evalue>4.19574e-08</Hsp_evalue>
+      <Hsp_query-from>32</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>166</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>36</Hsp_identity>
+      <Hsp_positive>67</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>145</Hsp_align-len>
+      <Hsp_qseq>RVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>QLSRHWHTVVLASSDRSLIEEEGPFRNFIQNIT-VESGNLNGFFLTRKNGQCIPLYLTAFKTEEARQFKLNYYGTNDVYYESSKPNEYAKFIFYNYHDGKVNVVANLFGRTPNLSNEIKKRFEEDFMNRGFRRENILDISEVDHC</Hsp_hseq>
+      <Hsp_midline>++S  W+++ +AS D + I+E G  R F++NI  +++G+L   F     G+C+ + +   KTE+  ++ +NY G N V    +    +  F   N+ +G       L+               E     G   +NI+D++  D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>pdb|2HLV|A</Hit_id>
+  <Hit_def>Chain A, Odorant-binding protein [Bos taurus]</Hit_def>
+  <Hit_accession>2HLV_A</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>51.2174</Hsp_bit-score>
+      <Hsp_score>121</Hsp_score>
+      <Hsp_evalue>5.88697e-08</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>156</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>35</Hsp_identity>
+      <Hsp_positive>68</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>149</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRN-IEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY--------ETCEKY-------GLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>NLSELSGPWRTVYIGSTNPEKIQENGPFRTYFRELVFDDEKGTVDFYFSVKRDGKCKNVHVKATKQD-DGTYVADYEGQNVFKIVSLSRTHLVAHNINVDKHGQTTELTELFVKGLNVEDEDLEKFWKLTEDKGIDKKNVVNFLENEDC</Hsp_hseq>
+      <Hsp_midline>N++ +SG W ++++ S +  +I+ENG  R + R  +   + G++ F F     G+C  V V   K + +G Y  +YEGQN   +        +  ++   ++G  T    L+        E  EK+       G+  +N+++    + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>pdb|8A0D|A</Hit_id>
+  <Hit_def>Chain A, Allergen lipocalin Cav p 1 isoform 1 [Cavia porcellus] &gt;pdb|8A0D|B Chain B, Allergen lipocalin Cav p 1 isoform 1 [Cavia porcellus] &gt;pdb|8A0D|C Chain C, Allergen lipocalin Cav p 1 isoform 1 [Cavia porcellus] &gt;pdb|8A0D|D Chain D, Allergen lipocalin Cav p 1 isoform 1 [Cavia porcellus] &gt;pdb|8A0D|E Chain E, Allergen lipocalin Cav p 1 isoform 1 [Cavia porcellus]</Hit_def>
+  <Hit_accession>8A0D_A</Hit_accession>
+  <Hit_len>157</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.8322</Hsp_bit-score>
+      <Hsp_score>120</Hsp_score>
+      <Hsp_evalue>9.07224e-08</Hsp_evalue>
+      <Hsp_query-from>30</Hsp_query-from>
+      <Hsp_query-to>138</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>30</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>VARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLI-FDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLAL</Hsp_qseq>
+      <Hsp_hseq>MAEINGDWNTIALSADNKEKIEEGGPLRVYFRQVDCNDDCSEITFRLYVKLSGECKESTVIASQTPDDF-YTVQFAGENTFLIVDKQEDLFTLYNTNVDENGLVTRGYAI</Hsp_hseq>
+      <Hsp_midline>+A ++G W +I +++D+  +I+E G LRV+ R ++   + S I F     + GEC    V+  +T  +  Y++ + G+NT  + +    LF  ++     NG  T   A+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>pdb|1DZJ|A</Hit_id>
+  <Hit_def>Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZJ|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZK|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZK|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZM|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZM|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1DZP|A Chain A, Odorant-binding Protein [Sus scrofa] &gt;pdb|1DZP|B Chain B, Odorant-binding Protein [Sus scrofa] &gt;pdb|1E00|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1E00|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1E02|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1E02|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1E06|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1E06|B Chain B, ODORANT-BINDING PROTEIN [Sus scrofa] &gt;pdb|1HQP|A Chain A, ODORANT-BINDING PROTEIN [Sus scrofa]</Hit_def>
+  <Hit_accession>1DZJ_A</Hit_accession>
+  <Hit_len>157</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>1.20542e-07</Hsp_evalue>
+      <Hsp_query-from>32</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>11</Hsp_hit-from>
+      <Hsp_hit-to>155</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>62</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>146</Hsp_align-len>
+      <Hsp_qseq>RVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIF-DFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>ELSGKWITSYIGSSDLEKIGENAPFQVFMRSIEFDDKESKVYLNFFSKENGICEEFSLIGTKQEGN-TYDVNYAGNNKFVVSYASETALIISNINVDEEGDKTIMTGLLGKGTDIEDQDLEKFKEVTRENGIPEENIVNIIERDDC</Hsp_hseq>
+      <Hsp_midline> +SG W + ++ S DL +I EN   +VF+R+IE     S ++ +F     G C    ++  K E N  Y +NY G N   VS       I  ++     G +T    L                E   + G+  +NI+++  +D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>pdb|1A3Y|A</Hit_id>
+  <Hit_def>Chain A, ODORANT BINDING PROTEIN [Sus scrofa] &gt;pdb|1A3Y|B Chain B, ODORANT BINDING PROTEIN [Sus scrofa]</Hit_def>
+  <Hit_accession>1A3Y_A</Hit_accession>
+  <Hit_len>149</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>1.52186e-07</Hsp_evalue>
+      <Hsp_query-from>32</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>147</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>62</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>146</Hsp_align-len>
+      <Hsp_qseq>RVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIF-DFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY---------------ETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>ELSGKWITSYIGSSDLEKIGENAPFQVFMRSIEFDDKESKVYLNFFSKENGICEEFSLIGTKQEGN-TYDVNYAGNNKFVVSYASETALIISNINVDEEGDKTIMTGLLGKGTDIEDQDLEKFKEVTRENGIPEENIVNIIERDDC</Hsp_hseq>
+      <Hsp_midline> +SG W + ++ S DL +I EN   +VF+R+IE     S ++ +F     G C    ++  K E N  Y +NY G N   VS       I  ++     G +T    L                E   + G+  +NI+++  +D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>pdb|1E5P|A</Hit_id>
+  <Hit_def>Chain A, APHRODISIN [Mesocricetus auratus] &gt;pdb|1E5P|B Chain B, APHRODISIN [Mesocricetus auratus] &gt;pdb|1E5P|C Chain C, APHRODISIN [Mesocricetus auratus] &gt;pdb|1E5P|D Chain D, APHRODISIN [Mesocricetus auratus]</Hit_def>
+  <Hit_accession>1E5P_A</Hit_accession>
+  <Hit_len>151</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>2.82903e-07</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>138</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>111</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>33</Hsp_identity>
+      <Hsp_positive>56</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>111</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTV-AVSETDYRLFITFHLQNFRNGTETHTLAL</Hsp_qseq>
+      <Hsp_hseq>DFAELQGKWYTIVIAADNLEKIEEGGPLRFYFRHIDCYKNCSEXEITFYVITNNQCSKTTVIGYLKGNGTYETQFEGNNIFQPLYITSDKIFFT-NKNXDRAGQETNXIVV</Hsp_hseq>
+      <Hsp_midline>+ A + G WY+I +A+D+L +I+E G LR + R+I+  KN S      Y++     +   V    + NG Y   +EG N    +  T  ++F T +    R G ET+ + +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>pdb|1BJ7|A</Hit_id>
+  <Hit_def>Chain A, D 2 [Bos taurus] &gt;pdb|4WFU|A Chain A, Allergen Bos d 2 [Bos taurus] &gt;pdb|4WFV|A Chain A, Allergen Bos d 2 [Bos taurus]</Hit_def>
+  <Hit_accession>1BJ7_A</Hit_accession>
+  <Hit_len>156</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>1.09787e-06</Hsp_evalue>
+      <Hsp_query-from>31</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>39</Hsp_identity>
+      <Hsp_positive>65</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>146</Hsp_align-len>
+      <Hsp_qseq>ARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKN-GSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITF-------HLQNFRNGTETHTLALYETCEKY-------GLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>SKIPGEWRIIYAAADNKDKIVEGGPLRNYYRRIECINDCESLSITFYLKDQGTCLLLTEVAKRQE-GYVYVLEFYGTNTLEVIHVSENMLVTYVENYDGERITKMTEGLAKGTSFTPEELEKYQQLNSERGVPNENIENLIKTDNC</Hsp_hseq>
+      <Hsp_midline>+++ G W  I+ A+D+ ++I E G LR + R IE + +  SL   F    QG C+ +  V ++ E    Y + + G NT+ V      + +T+        +     G    T    E  EKY       G+ ++NI +L   D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>pdb|1PBO|A</Hit_id>
+  <Hit_def>Chain A, ODORANT BINDING PROTEIN [Bos taurus] &gt;pdb|1PBO|B Chain B, ODORANT BINDING PROTEIN [Bos taurus]</Hit_def>
+  <Hit_accession>1PBO_A</Hit_accession>
+  <Hit_len>159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>1.30354e-06</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>159</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>36</Hsp_identity>
+      <Hsp_positive>70</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>147</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRN-IEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY-------ETCEKY-------GLGSQNIID-LTNKD</Hsp_qseq>
+      <Hsp_hseq>NLSELSGPWRTVYIGSTNPEKIQENGPFRTYFRELVFDDEKGTVDFYFSVKRDGKWKNVHVKATKQD-DGTYVADYEGQNVFKIVSLSRTHLVAHNINVDKHGQKTELTGLFVKLNVEDEDLEKFWKLTEDKGIDKKNVVNFLENED</Hsp_hseq>
+      <Hsp_midline>N++ +SG W ++++ S +  +I+ENG  R + R  +   + G++ F F     G+   V V   K + +G Y  +YEGQN   +        +  ++   ++G +T    L+       E  EK+       G+  +N+++ L N+D</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>pdb|4ODD|A</Hit_id>
+  <Hit_def>Chain A, LIPOCALIN ALLERGEN [Canis lupus familiaris] &gt;pdb|4ODD|B Chain B, LIPOCALIN ALLERGEN [Canis lupus familiaris] &gt;pdb|4ODD|C Chain C, LIPOCALIN ALLERGEN [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>4ODD_A</Hit_accession>
+  <Hit_len>158</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>1.40782e-06</Hsp_evalue>
+      <Hsp_query-from>30</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>40</Hsp_identity>
+      <Hsp_positive>67</Hsp_positive>
+      <Hsp_gaps>23</Hsp_gaps>
+      <Hsp_align-len>151</Hsp_align-len>
+      <Hsp_qseq>VARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIE-HLKNGSLIFDFEYMVQGECVAVVVVCEKTEKN---GEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY--------ETCEKY-------GLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>LTQVSGPWKTLYVSSNNLDKIGENGPFRIYLRGINVDIPRLKMLFNFYVKVDGECVENSVGASIGRDNLIKGEYN----GGNYFRIIDMTPNALIGYDVNVDSKGKITKVALLMGRGAHVNEEDIAKFKKLSREKGIPEENIIYLGDTDNC</Hsp_hseq>
+      <Hsp_midline>+ +VSG W +++++S++L++I ENG  R+++R I   +    ++F+F   V GECV   V       N   GEY+    G N   + +      I + +     G  T    L         E   K+       G+  +NII L + D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>pdb|4R0B|A</Hit_id>
+  <Hit_def>Chain A, Glycodelin [Homo sapiens]</Hit_def>
+  <Hit_accession>4R0B_A</Hit_accession>
+  <Hit_len>169</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>1.80877e-06</Hsp_evalue>
+      <Hsp_query-from>25</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>108</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>52</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>103</Hsp_align-len>
+      <Hsp_qseq>QRNYNVARVSGVWYSIFMASDDLNRIKE-NGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQN</Hsp_qseq>
+      <Hsp_hseq>KQDLELPKLAGTWHSMAMATNEISLMATLKAPLRVHITSLLPTPEDNLEIVLHRWENNSCVEKKVLGEKTENPKKFKINYTVANEATLLDTDYDNFLFLCLQD</Hsp_hseq>
+      <Hsp_midline>+++  + +++G W+S+ MA+++++ +      LRV + ++      +L           CV   V+ EKTE   ++ INY   N   + +TDY  F+   LQ+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>pdb|3SAO|A</Hit_id>
+  <Hit_def>Chain A, Extracellular fatty acid-binding protein [Gallus gallus] &gt;pdb|3SAO|B Chain B, Extracellular fatty acid-binding protein [Gallus gallus]</Hit_def>
+  <Hit_accession>3SAO_A</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>2.71938e-06</Hsp_evalue>
+      <Hsp_query-from>31</Hsp_query-from>
+      <Hsp_query-to>139</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>114</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>48</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>ARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY</Hsp_qseq>
+      <Hsp_hseq>SEVAGKWYIVALASNTDFFLAEKGKMKMVMARISFLGEDELEVSYAAPSPKGCRKWETTFKKTSDDGEVYYSEEAEKTVEVLDTDYKSYAVIFATRVKDGRTLHMMRLY</Hsp_hseq>
+      <Hsp_midline>+ V+G WY + +AS+    + E G +++ +  I  L    L   +       C       +KT  +GE   + E + TV V +TDY+ +        ++G   H + LY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>pdb|1OBP|A</Hit_id>
+  <Hit_def>Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1OBP|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus]</Hit_def>
+  <Hit_accession>1OBP_A</Hit_accession>
+  <Hit_len>159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>2.8506e-06</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>159</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>36</Hsp_identity>
+      <Hsp_positive>69</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>147</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRN-IEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY-------ETCEKY-------GLGSQNIID-LTNKD</Hsp_qseq>
+      <Hsp_hseq>NLSELSGPWRTVYIGSTNPEKIQENGPFRTYFRELVFDDEKGTVDFYFSVKRDGKWKNVHVKATKQD-DGTYVADYEGQNVFKIVSLSRTHLVAHNINVDKHGQTTELTGLFVKLNVEDEDLEKFWKLTEDKGIDKKNVVNFLENED</Hsp_hseq>
+      <Hsp_midline>N++ +SG W ++++ S +  +I+ENG  R + R  +   + G++ F F     G+   V V   K + +G Y  +YEGQN   +        +  ++   ++G  T    L+       E  EK+       G+  +N+++ L N+D</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>pdb|1G85|A</Hit_id>
+  <Hit_def>Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1G85|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus]</Hit_def>
+  <Hit_accession>1G85_A</Hit_accession>
+  <Hit_len>159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.8246</Hsp_bit-score>
+      <Hsp_score>107</Hsp_score>
+      <Hsp_evalue>5.6839e-06</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>155</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>149</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>33</Hsp_identity>
+      <Hsp_positive>65</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>142</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRN-IEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY-------ETCEKY-------GLGSQNIIDL</Hsp_qseq>
+      <Hsp_hseq>NLSELSGPWRTVYIGSTNPEKIQENGPFRTYFRELVFDDEKGTVDFYFSVKRDGKWKNVHVKATKQD-DGTYVADYEGQNVFKIVSLSRTHLVAHNINVDKHGQTTELTGLFVKLNVEDEDLEKFWKLTEDKGIDKKNVVNF</Hsp_hseq>
+      <Hsp_midline>N++ +SG W ++++ S +  +I+ENG  R + R  +   + G++ F F     G+   V V   K + +G Y  +YEGQN   +        +  ++   ++G  T    L+       E  EK+       G+  +N+++ </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>pdb|1GT1|A</Hit_id>
+  <Hit_def>Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT1|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT3|A Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT3|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT4|A Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT4|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT5|A Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1GT5|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1HN2|A Chain A, ODORANT-BINDING PROTEIN [Bos taurus] &gt;pdb|1HN2|B Chain B, ODORANT-BINDING PROTEIN [Bos taurus]</Hit_def>
+  <Hit_accession>1GT1_A</Hit_accession>
+  <Hit_len>159</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.4394</Hsp_bit-score>
+      <Hsp_score>106</Hsp_score>
+      <Hsp_evalue>8.64286e-06</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>155</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>149</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>33</Hsp_identity>
+      <Hsp_positive>65</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>142</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRN-IEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY-------ETCEKY-------GLGSQNIIDL</Hsp_qseq>
+      <Hsp_hseq>NLSELSGPWRTVYIGSTNPEKIQENGPFRTYFRELVFDDEKGTVDFYFSVKRDGKWKNVHVKATKQD-DGTYVADYEGQNVFKIVSLSRTHLVAHNINVDKHGQTTELTELFVKLNVEDEDLEKFWKLTEDKGIDKKNVVNF</Hsp_hseq>
+      <Hsp_midline>N++ +SG W ++++ S +  +I+ENG  R + R  +   + G++ F F     G+   V V   K + +G Y  +YEGQN   +        +  ++   ++G  T    L+       E  EK+       G+  +N+++ </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>pdb|3FIQ|A</Hit_id>
+  <Hit_def>Chain A, Odorant-binding protein 1F [Rattus norvegicus] &gt;pdb|3FIQ|B Chain B, Odorant-binding protein 1F [Rattus norvegicus]</Hit_def>
+  <Hit_accession>3FIQ_A</Hit_accession>
+  <Hit_len>157</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>9.78958e-06</Hsp_evalue>
+      <Hsp_query-from>31</Hsp_query-from>
+      <Hsp_query-to>161</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>155</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>40</Hsp_identity>
+      <Hsp_positive>71</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>152</Hsp_align-len>
+      <Hsp_qseq>ARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGS----LIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAV-SETDYRLFITFHLQNF-RNGTETHTL---------------ALYETCEKYGLGSQNIIDLTNKDPC</Hsp_qseq>
+      <Hsp_hseq>SEVNGDWRTLYIVADNVEKVAEGGSLRAY---FQHMECGDECQELKIIFNVKLDSECQTHTVVGQKHE-DGRYTTDYSGRNYFHVLKKTDDIIF--FHNVNVDESGKETNVILVAGKREDLNKAQKQELRKLAEEYNIPNENTQHLVPTDTC</Hsp_hseq>
+      <Hsp_midline>+ V+G W ++++ +D++ ++ E G LR +    +H++ G     L   F   +  EC    VV +K E +G Y+ +Y G+N   V  +TD  +F  FH  N   +G ET+ +                L +  E+Y + ++N   L   D C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>pdb|2XST|A</Hit_id>
+  <Hit_def>Chain A, LIPOCALIN 15 [Homo sapiens]</Hit_def>
+  <Hit_accession>2XST_A</Hit_accession>
+  <Hit_len>161</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.669</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>1.3587e-05</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>139</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>123</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>49</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>118</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY</Hsp_qseq>
+      <Hsp_hseq>VLLQPDFNAEKFSGLWYVVSMASDCRVFLGKKDHLSMSTRAIRPTEEGGLHVHMEFPGADGCNQVDAEYLKVGSEGHFRVPALGYLDVRIVDTDYSSFAVLYIYKELEGALSTMVQLY</Hsp_hseq>
+      <Hsp_midline> ++Q ++N  + SG+WY + MASD    + +   L +  R I   + G L    E+     C  V     K    G + +   G   V + +TDY  F   ++     G  +  + LY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>pdb|1JZU|A</Hit_id>
+  <Hit_def>Chain A, lipocalin Q83 [Coturnix coturnix] &gt;pdb|2KT4|B Chain B, Extracellular fatty acid-binding protein [Coturnix japonica] &gt;pdb|2LBV|A Chain A, Extracellular fatty acid-binding protein [Coturnix japonica]</Hit_def>
+  <Hit_accession>1JZU_A</Hit_accession>
+  <Hit_len>157</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.8986</Hsp_bit-score>
+      <Hsp_score>102</Hsp_score>
+      <Hsp_evalue>2.35094e-05</Hsp_evalue>
+      <Hsp_query-from>31</Hsp_query-from>
+      <Hsp_query-to>139</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>115</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>48</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>ARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTLALY</Hsp_qseq>
+      <Hsp_hseq>SEIAGKWYVVALASNTEFFLREKDKMKMAMARISFLGEDELKVSYAVPKPNGCRKWETTFKKTSDDGEVYYSEEAKKKVEVLDTDYKSYAVIYATRVKDGRTLHMMRLY</Hsp_hseq>
+      <Hsp_midline>+ ++G WY + +AS+    ++E   +++ +  I  L    L   +       C       +KT  +GE   + E +  V V +TDY+ +   +    ++G   H + LY</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>pdb|1EXS|A</Hit_id>
+  <Hit_def>Chain A, Beta-lactoglobulin [Sus scrofa]</Hit_def>
+  <Hit_accession>1EXS_A</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.1282</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>4.87364e-05</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>136</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>117</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>57</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>116</Hsp_align-len>
+      <Hsp_qseq>TVMQRNYNVARVSGVWYSIFMASDDLNRIK-ENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYRLFITFHLQNFRNGTETHTL</Hsp_qseq>
+      <Hsp_hseq>TPIMTELDTQKVAGTWHTVAMAVSDVSLLDAKSSPLKAYVEGLKPTPEGDLEILLQKRENDKCAQEVLLAKKTDIPAVFKINALDENQLFLLDTDYDSHLLLCMEN--SASPEHSL</Hsp_hseq>
+      <Hsp_midline>T +    +  +V+G W+++ MA  D++ +  ++  L+ +V  ++    G L    +     +C   V++ +KT+    + IN   +N + + +TDY   +   ++N  + +  H+L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>pdb|8AEH|AA1</Hit_id>
+  <Hit_def>Chain AA1, Major allergen Can f 1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8AEH_AA1</Hit_accession>
+  <Hit_len>169</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.1282</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>5.9227e-05</Hsp_evalue>
+      <Hsp_query-from>19</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>106</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>43</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>99</Hsp_align-len>
+      <Hsp_qseq>DPHTVMQRNYNVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYR</Hsp_qseq>
+      <Hsp_hseq>DPQDTPALGKDTVAVSGKWYLKAMTAD--QEVPEKPD-SVTPMILKAQKGGNLEAKITMLTNGQCQNITVVLHKTSEPGKYTA-YEGQRVVFIQPSPVR</Hsp_hseq>
+      <Hsp_midline>DP        +   VSG WY   M +D    + E  D  V    ++  K G+L      +  G+C  + VV  KT + G+Y+  YEGQ  V +  +  R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>pdb|7DRU|A</Hit_id>
+  <Hit_def>Chain A, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|B Chain B, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|C Chain C, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|D Chain D, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|E Chain E, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|F Chain F, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|7DRU|G Chain G, Major allergen Can f 1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>7DRU_A</Hit_accession>
+  <Hit_len>163</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>40.4318</Hsp_bit-score>
+      <Hsp_score>93</Hsp_score>
+      <Hsp_evalue>0.000450379</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>100</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>40</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>85</Hsp_align-len>
+      <Hsp_qseq>VSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYR</Hsp_qseq>
+      <Hsp_hseq>VSGKWYLKAMTAD--QEVPEKPD-SVTPMILKAQKGGNLEAKITMLTNGQCQNITVVLHKTSEPGKYTA-YEGQRVVFIQPSPVR</Hsp_hseq>
+      <Hsp_midline>VSG WY   M +D    + E  D  V    ++  K G+L      +  G+C  + VV  KT + G+Y+  YEGQ  V +  +  R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>pdb|8VQF|C</Hit_id>
+  <Hit_def>Chain C, Major allergen Can f 1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8VQF_C</Hit_accession>
+  <Hit_len>156</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>40.0466</Hsp_bit-score>
+      <Hsp_score>92</Hsp_score>
+      <Hsp_evalue>0.00056303</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>93</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>41</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>89</Hsp_align-len>
+      <Hsp_qseq>NVARVSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYR</Hsp_qseq>
+      <Hsp_hseq>DTVAVSGKWYLKAMTAD--QEVPEKPD-SVTPMILKAQKGGNLEAKITMLTNGQCQNITVVLHKTSEPGKYTA-YEGQRVVFIQPSPVR</Hsp_hseq>
+      <Hsp_midline>+   VSG WY   M +D    + E  D  V    ++  K G+L      +  G+C  + VV  KT + G+Y+  YEGQ  V +  +  R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>pdb|8VQG|A</Hit_id>
+  <Hit_def>Chain A, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|8VQG|B Chain B, Major allergen Can f 1 [Canis lupus familiaris] &gt;pdb|8VQG|C Chain C, Major allergen Can f 1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8VQG_A</Hit_accession>
+  <Hit_len>148</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>39.6614</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>0.00067935</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>85</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>40</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>85</Hsp_align-len>
+      <Hsp_qseq>VSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYR</Hsp_qseq>
+      <Hsp_hseq>VSGKWYLKAMTAD--QEVPEKPD-SVTPMILKAQKGGNLEAKITMLTNGQCQNITVVLHKTSEPGKYTA-YEGQRVVFIQPSPVR</Hsp_hseq>
+      <Hsp_midline>VSG WY   M +D    + E  D  V    ++  K G+L      +  G+C  + VV  KT + G+Y+  YEGQ  V +  +  R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>pdb|8EPU|A</Hit_id>
+  <Hit_def>Chain A, Major allergen Can f 1 [Canis lupus familiaris]</Hit_def>
+  <Hit_accession>8EPU_A</Hit_accession>
+  <Hit_len>149</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>39.6614</Hsp_bit-score>
+      <Hsp_score>91</Hsp_score>
+      <Hsp_evalue>0.000735953</Hsp_evalue>
+      <Hsp_query-from>33</Hsp_query-from>
+      <Hsp_query-to>117</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>86</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>40</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>85</Hsp_align-len>
+      <Hsp_qseq>VSGVWYSIFMASDDLNRIKENGDLRVFVRNIEHLKNGSLIFDFEYMVQGECVAVVVVCEKTEKNGEYSINYEGQNTVAVSETDYR</Hsp_qseq>
+      <Hsp_hseq>VSGKWYLKAMTAD--QEVPEKPD-SVTPMILKAQKGGNLEAKITMLTNGQCQNITVVLHKTSEPGKYTA-YEGQRVVFIQPSPVR</Hsp_hseq>
+      <Hsp_midline>VSG WY   M +D    + E  D  V    ++  K G+L      +  G+C  + VV  KT + G+Y+  YEGQ  V +  +  R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>100</Statistics_hsp-len>
+      <Statistics_eff-space>2373619460</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

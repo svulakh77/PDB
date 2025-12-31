@@ -1,0 +1,62 @@
+group_id,pdb_id,chain_desired,residue_desired,window_desired,chain_found,residue_found,window_found,distance,resolution,protein_name
+1,3D6H,B,371,FRK,D,151,AEI,2.7259407550421946,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+3,8QYU,B,95,AEV,A,787,TRI,2.7408394699434693,1.96,Beta-cardiac myosin S1 fragment in the pre-powerstroke state complexed to Omecamtiv mecarbil
+4,4I4T,C,261,VPY,B,404,AFL,2.127624731948752,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex
+5,4I4T,D,261,VPF,C,404,AFV,1.960949004946329,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex
+6,1BML,B,690,QGT,A,767,ARP,3.488970335213528,2.9,COMPLEX OF THE CATALYTIC DOMAIN OF HUMAN PLASMIN AND STREPTOKINASE
+7,7XNI,E,115,GEK,D,373,ASL,3.763503686725965,3.5,human KCNQ1-CaM in apo state
+8,2RA3,B,146,ASS,A,202,CNG,2.8249725662384764,1.46,Human cationic trypsin complexed with bovine pancreatic trypsin inhibitor (BPTI)
+9,2RA3,B,146,ASS,A,204,GQL,3.5484626248560107,1.46,Human cationic trypsin complexed with bovine pancreatic trypsin inhibitor (BPTI)
+10,5I0I,B,94,DKD,A,687,YKV,2.9521251667231176,3.15,Crystal structure of myosin X motor domain with 2IQ motifs in pre-powerstroke state
+11,1I3O,D,375,NRK,A,151,DNS,3.675635183203036,2.7,CRYSTAL STRUCTURE OF THE COMPLEX OF XIAP-BIR2 AND CASPASE 3
+12,8ZB7,H,116,EAE,G,116,EAE,3.884292213518458,3.19,Human left ventricle ATM complex
+13,8ZB7,H,116,EAE,G,113,KLE,3.4964617830029145,3.19,Human left ventricle ATM complex
+16,4OGX,A,527,KEK,C,56,ESG,3.648969717605252,2.4,Crystal structure of Fab DX-2930 in complex with human plasma kallikrein at 2.4 Angstrom resolution
+17,2BE6,A,114,GEK,B,1632,FKK,2.945242604608324,2.0,2.0 A crystal structure of the CaV1.2 IQ domain-Ca/CaM complex
+18,1JXQ,B,371,LLR,A,394,FLR,3.7018818187511098,2.8,"Structure of cleaved, CARD domain deleted Caspase-9"
+19,3D6H,B,371,FRK,E,395,LTR,2.8667692617300053,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+20,3E4C,B,371,FRK,A,148,QKS,3.998241363399662,2.05,Procaspase-1 zymogen domain crystal structure
+21,3D6H,B,371,FRK,E,397,RCF,3.79523451185826,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+22,3D6H,B,371,FRK,E,394,TLT,3.5750667126642592,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+23,3D6H,B,371,FRK,E,396,TRC,3.690951774271779,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+24,2BE6,A,72,MMA,B,1619,FYA,3.704726170717614,2.0,2.0 A crystal structure of the CaV1.2 IQ domain-Ca/CaM complex
+25,1FUJ,B,146,GAH,A,60,LRD,2.938913064382816,2.2,PR3 (MYELOBLASTIN)
+27,7XNI,E,115,GEK,D,376,IQT,2.2192888500598515,3.5,human KCNQ1-CaM in apo state
+30,7XNI,E,115,GEK,D,380,WRC,2.210385260537183,3.5,human KCNQ1-CaM in apo state
+31,2BE6,A,114,GEK,B,1628,YFR,3.8352770434481,2.0,2.0 A crystal structure of the CaV1.2 IQ domain-Ca/CaM complex
+32,4DRX,C,125,GHL,B,179,SDT,3.145414122178509,2.22,GTP-Tubulin in complex with a DARPIN
+33,4DRX,C,125,GHL,B,181,TVV,3.828185732171312,2.22,GTP-Tubulin in complex with a DARPIN
+34,7RHS,B,517,GKE,C,590,TEY,3.9688403847975495,2.93,Cryo-EM structure of apo-state of human CNGA3/CNGB3 channel
+35,7RHS,B,517,GKE,C,493,VEL,3.630265279562898,2.93,Cryo-EM structure of apo-state of human CNGA3/CNGB3 channel
+36,3U11,B,630,GKK,C,691,NEV,3.012052622382285,2.5,Tetramerization dynamics of the C-terminus underlies isoform-specific cAMP-gating in HCN channels
+37,1I4O,B,145,GQV,A,230,YYS,3.785839537011576,2.4,CRYSTAL STRUCTURE OF THE XIAP/CASPASE-7 COMPLEX
+38,7LG1,B,514,GRE,D,583,MEA,3.2673625449282446,2.7,Cryo-EM structure of human cGMP-bound CNGA1_E365Q channel in Na+/Ca2+
+39,7LFT,B,514,GRE,C,587,TEY,3.905003072982136,2.6,Cryo-EM structure of human Apo CNGA1 channel in K+/Ca2+
+40,3E4C,B,238,HGI,A,297,KDS,3.9962318501308194,2.05,Procaspase-1 zymogen domain crystal structure
+43,4I4T,C,261,VPY,B,403,KAF,3.47502561141641,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex
+47,4OGX,A,527,KEK,C,57,SGV,2.695185522371346,2.4,Crystal structure of Fab DX-2930 in complex with human plasma kallikrein at 2.4 Angstrom resolution
+48,1JXQ,B,371,LLR,A,397,KKL,3.549275559885427,2.8,"Structure of cleaved, CARD domain deleted Caspase-9"
+50,7XNI,E,73,MMA,D,516,KVI,2.090276775931827,3.5,human KCNQ1-CaM in apo state
+51,1I3O,D,375,NRK,A,150,LDN,3.8927169175268848,2.7,CRYSTAL STRUCTURE OF THE COMPLEX OF XIAP-BIR2 AND CASPASE 3
+52,4I4T,C,261,VPY,B,406,LHW,2.748961258366513,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex
+53,1JXQ,B,371,LLR,A,367,LQS,3.634100851655054,2.8,"Structure of cleaved, CARD domain deleted Caspase-9"
+54,1JXQ,B,371,LLR,A,395,LRK,3.230997988238311,2.8,"Structure of cleaved, CARD domain deleted Caspase-9"
+55,2AR9,B,385,LLR,A,407,MLR,3.296080854590793,2.8,Crystal structure of a dimeric caspase-9
+56,1JXQ,B,371,LLR,A,396,RKK,3.804029574017531,2.8,"Structure of cleaved, CARD domain deleted Caspase-9"
+57,4JR1,B,263,LTR,A,296,LTK,3.5300698293376582,2.149,Human procaspase-7 bound to Ac-DEVD-CMK
+58,1I3O,D,375,NRK,B,395,LTK,3.3027069200884305,2.7,CRYSTAL STRUCTURE OF THE COMPLEX OF XIAP-BIR2 AND CASPASE 3
+59,4JR1,B,263,LTR,A,295,MLT,3.576042645159592,2.149,Human procaspase-7 bound to Ac-DEVD-CMK
+60,4JR1,B,263,LTR,A,297,TKE,3.3335562092156183,2.149,Human procaspase-7 bound to Ac-DEVD-CMK
+61,8ZB7,H,95,LVE,G,95,LVE,3.72651110289504,3.19,Human left ventricle ATM complex
+62,8ZB7,H,95,LVE,G,96,VEE,2.968938699266127,3.19,Human left ventricle ATM complex
+63,1BML,B,690,QGT,D,327,LYD,3.378274411589443,2.9,COMPLEX OF THE CATALYTIC DOMAIN OF HUMAN PLASMIN AND STREPTOKINASE
+65,7XNI,E,73,MMA,D,519,RRM,3.9864938228975193,3.5,human KCNQ1-CaM in apo state
+66,2BE6,A,72,MMA,B,1622,TFL,3.3489870110228845,2.0,2.0 A crystal structure of the CaV1.2 IQ domain-Ca/CaM complex
+67,3D6H,B,358,MQE,A,133,NVK,3.818232706370841,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+68,3D6H,B,358,MQE,A,134,VKL,2.9774455494601417,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+69,3D6H,B,358,MQE,A,132,XXX,3.192757742140796,2.0,Crystal structure of human caspase-1 with a naturally-occurring Asn263->Ser substitution in complex with 3-[2-(2-benzyloxycarbonylamino-3-methyl-butyrylamino)-propionylamino]-4-oxo-pentanoic acid (z-VAD-FMK)
+70,8ZBN,C,95,NEL,L,637,TKS,2.7524325604817346,3.02,Mouse MYH6 R404Q left ventricle ATM complex
+71,1BML,B,690,QGT,A,768,RPN,3.533323223255977,2.9,COMPLEX OF THE CATALYTIC DOMAIN OF HUMAN PLASMIN AND STREPTOKINASE
+72,4I4T,D,261,VPF,C,403,RAF,2.884108874505262,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex
+74,7XNI,E,138,VNY,D,182,RSK,2.191374454537618,3.5,human KCNQ1-CaM in apo state
+75,4I4T,D,261,VPF,C,406,VHW,2.615336307246165,1.8,Crystal structure of tubulin-RB3-TTL-Zampanolide complex

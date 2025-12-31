@@ -1,0 +1,630 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.16.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>/Users/Sheva/PDB/blast_db/pdbaa</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>sp|Q3SXZ7|TTLL9_HUMAN Probable tubulin polyglutamylase TTLL9 OS=Homo sapiens OX=9606 GN=TTLL9 PE=2 SV=3</BlastOutput_query-def>
+  <BlastOutput_query-len>439</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>0.001</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>sp|Q3SXZ7|TTLL9_HUMAN Probable tubulin polyglutamylase TTLL9 OS=Homo sapiens OX=9606 GN=TTLL9 PE=2 SV=3</Iteration_query-def>
+  <Iteration_query-len>439</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>pdb|6VZT|A</Hit_id>
+  <Hit_def>Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZT|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZU|A Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZU|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZU|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZU|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZV|A Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZV|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZV|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZV|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZW|A Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZW|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZW|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZW|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus]</Hit_def>
+  <Hit_accession>6VZT_A</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>156.377</Hsp_bit-score>
+      <Hsp_score>394</Hsp_score>
+      <Hsp_evalue>3.25037e-42</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>370</Hsp_query-to>
+      <Hsp_hit-from>30</Hsp_hit-from>
+      <Hsp_hit-to>340</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>166</Hsp_positive>
+      <Hsp_gaps>59</Hsp_gaps>
+      <Hsp_align-len>339</Hsp_align-len>
+      <Hsp_qseq>GWVEVKDEGEWDFYWCDVSWLRENFDHTYMDEHVRISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECL-----LWSGHRRQD------VHLTNVAVQKTSPDY--HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH-----------CFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDM</Hsp_qseq>
+      <Hsp_hseq>GLREAGDNDDWTLYWTDYSVSLERV--MEMKSYQKINHFPGMSEICRKDLLARNMSRMLKLFPKDF--------HFFPRTWCLPADWGDLQTYSRTRKNKTYICKPDSGCQGRGIFITRSVKEIK----------------PGEDMICQLYISKPFIIDGFKFDLRVYVLVTSCDPLRVFVYNEGLARFATTSYSHPNLDNLDEICMHLTNYSINKHSSNFVQDAFSGSKRKLSTFNSYMKT-HGYD-VEQIWRGIEDVIIKTLISAHPVIKHNYHTCFPSHTLNSACFEILGFDILLDRKLKPWLLEVNHSPSFSTDSKLDKEVKDSLLYDALVLINL</Hsp_hseq>
+      <Hsp_midline>G  E  D  +W  YW D S   E      M  + +I+HF    E+ RK+ + +N+ R  K   ++          FFP+T+ +P ++       R     T+I KP +  QG+GIF+ R +K+I                 P E+ + Q YI  P++I G KFDLRVYVLV S       V+ E L         H   D      +HLTN ++ K S ++      G K  L  F  Y+ + HG + VE ++R I+++ +K+L S   VI  + H           CFE+ G+DIL+D+ LKPWLLEVN SPS +  S+ D E+K  LL D L ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>pdb|6VZQ|A</Hit_id>
+  <Hit_def>Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZQ|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZQ|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZQ|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZR|A Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZR|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZR|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZR|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZS|A Chain A, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZS|B Chain B, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZS|C Chain C, Tubulin polyglutamylase TTLL6 [Mus musculus] &gt;pdb|6VZS|D Chain D, Tubulin polyglutamylase TTLL6 [Mus musculus]</Hit_def>
+  <Hit_accession>6VZQ_A</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>155.992</Hsp_bit-score>
+      <Hsp_score>393</Hsp_score>
+      <Hsp_evalue>4.6944e-42</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>370</Hsp_query-to>
+      <Hsp_hit-from>30</Hsp_hit-from>
+      <Hsp_hit-to>340</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>59</Hsp_gaps>
+      <Hsp_align-len>339</Hsp_align-len>
+      <Hsp_qseq>GWVEVKDEGEWDFYWCDVSWLRENFDHTYMDEHVRISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECL-----LWSGHRRQD------VHLTNVAVQKTSPDY--HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH-----------CFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDM</Hsp_qseq>
+      <Hsp_hseq>GLREAGDNDDWTLYWTDYSVSLERV--MEMKSYQKINHFPGMSEICRKDLLARNMSRMLKLFPKDF--------HFFPRTWCLPADWGDLQTYSRTRKNKTYICKPDSGARGRGIFITRSVKEIK----------------PGEDMICQLYISKPFIIDGFKFDLRVYVLVTSCDPLRVFVYNEGLARFATTSYSHPNLDNLDEICMHLTNYSINKHSSNFVQDAFSGSKRKLSTFNSYMKT-HGYD-VEQIWRGIEDVIIKTLISAHPVIKHNYHTCFPSHTLNSACFEILGFDILLDRKLKPWLLEVNISPSFSTDSKLDKEVKDSLLYDALVLINL</Hsp_hseq>
+      <Hsp_midline>G  E  D  +W  YW D S   E      M  + +I+HF    E+ RK+ + +N+ R  K   ++          FFP+T+ +P ++       R     T+I KP + ++G+GIF+ R +K+I                 P E+ + Q YI  P++I G KFDLRVYVLV S       V+ E L         H   D      +HLTN ++ K S ++      G K  L  F  Y+ + HG + VE ++R I+++ +K+L S   VI  + H           CFE+ G+DIL+D+ LKPWLLEVN SPS +  S+ D E+K  LL D L ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>pdb|8T42|N</Hit_id>
+  <Hit_def>Chain N, Tubulin polyglutamylase TTLL6 [Mus musculus]</Hit_def>
+  <Hit_accession>8T42_N</Hit_accession>
+  <Hit_len>503</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>156.762</Hsp_bit-score>
+      <Hsp_score>395</Hsp_score>
+      <Hsp_evalue>4.76968e-42</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>370</Hsp_query-to>
+      <Hsp_hit-from>80</Hsp_hit-from>
+      <Hsp_hit-to>390</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>166</Hsp_positive>
+      <Hsp_gaps>59</Hsp_gaps>
+      <Hsp_align-len>339</Hsp_align-len>
+      <Hsp_qseq>GWVEVKDEGEWDFYWCDVSWLRENFDHTYMDEHVRISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECL-----LWSGHRRQD------VHLTNVAVQKTSPDY--HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH-----------CFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDM</Hsp_qseq>
+      <Hsp_hseq>GLREAGDNDDWTLYWTDYSVSLERV--MEMKSYQKINHFPGMSEICRKDLLARNMSRMLKLFPKDF--------HFFPRTWCLPADWGDLQTYSRTRKNKTYICKPDSGCQGRGIFITRSVKEIK----------------PGEDMICQLYISKPFIIDGFKFDLRVYVLVTSCDPLRVFVYNEGLARFATTSYSHPNLDNLDEICMHLTNYSINKHSSNFVQDAFSGSKRKLSTFNSYMKT-HGYD-VEQIWRGIEDVIIKTLISAHPVIKHNYHTCFPSHTLNSACFEILGFDILLDRKLKPWLLEVNHSPSFSTDSKLDKEVKDSLLYDALVLINL</Hsp_hseq>
+      <Hsp_midline>G  E  D  +W  YW D S   E      M  + +I+HF    E+ RK+ + +N+ R  K   ++          FFP+T+ +P ++       R     T+I KP +  QG+GIF+ R +K+I                 P E+ + Q YI  P++I G KFDLRVYVLV S       V+ E L         H   D      +HLTN ++ K S ++      G K  L  F  Y+ + HG + VE ++R I+++ +K+L S   VI  + H           CFE+ G+DIL+D+ LKPWLLEVN SPS +  S+ D E+K  LL D L ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>pdb|8U3Z|N</Hit_id>
+  <Hit_def>Chain N, Tubulin polyglutamylase TTLL6 [Mus musculus]</Hit_def>
+  <Hit_accession>8U3Z_N</Hit_accession>
+  <Hit_len>822</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>158.688</Hsp_bit-score>
+      <Hsp_score>400</Hsp_score>
+      <Hsp_evalue>1.92119e-41</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>370</Hsp_query-to>
+      <Hsp_hit-from>80</Hsp_hit-from>
+      <Hsp_hit-to>390</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>112</Hsp_identity>
+      <Hsp_positive>166</Hsp_positive>
+      <Hsp_gaps>59</Hsp_gaps>
+      <Hsp_align-len>339</Hsp_align-len>
+      <Hsp_qseq>GWVEVKDEGEWDFYWCDVSWLRENFDHTYMDEHVRISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECL-----LWSGHRRQD------VHLTNVAVQKTSPDY--HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH-----------CFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDM</Hsp_qseq>
+      <Hsp_hseq>GLREAGDNDDWTLYWTDYSVSLERV--MEMKSYQKINHFPGMSEICRKDLLARNMSRMLKLFPKDF--------HFFPRTWCLPADWGDLQTYSRTRKNKTYICKPDSGCQGRGIFITRSVKEIK----------------PGEDMICQLYISKPFIIDGFKFDLRVYVLVTSCDPLRVFVYNEGLARFATTSYSHPNLDNLDEICMHLTNYSINKHSSNFVQDAFSGSKRKLSTFNSYMKT-HGYD-VEQIWRGIEDVIIKTLISAHPVIKHNYHTCFPSHTLNSACFEILGFDILLDRKLKPWLLEVNHSPSFSTDSKLDKEVKDSLLYDALVLINL</Hsp_hseq>
+      <Hsp_midline>G  E  D  +W  YW D S   E      M  + +I+HF    E+ RK+ + +N+ R  K   ++          FFP+T+ +P ++       R     T+I KP +  QG+GIF+ R +K+I                 P E+ + Q YI  P++I G KFDLRVYVLV S       V+ E L         H   D      +HLTN ++ K S ++      G K  L  F  Y+ + HG + VE ++R I+++ +K+L S   VI  + H           CFE+ G+DIL+D+ LKPWLLEVN SPS +  S+ D E+K  LL D L ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>pdb|4YLR|A</Hit_id>
+  <Hit_def>Chain A, Tubulin polyglutamylase TTLL7 [Homo sapiens] &gt;pdb|4YLS|A Chain A, Tubulin polyglutamylase TTLL7 [Homo sapiens]</Hit_def>
+  <Hit_accession>4YLR_A</Hit_accession>
+  <Hit_len>487</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>123.635</Hsp_bit-score>
+      <Hsp_score>309</Hsp_score>
+      <Hsp_evalue>3.93438e-30</Hsp_evalue>
+      <Hsp_query-from>63</Hsp_query-from>
+      <Hsp_query-to>370</Hsp_query-to>
+      <Hsp_hit-from>30</Hsp_hit-from>
+      <Hsp_hit-to>349</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>98</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>72</Hsp_gaps>
+      <Hsp_align-len>350</Hsp_align-len>
+      <Hsp_qseq>GWVEVKDEGEW-DFYWCDVSWLRENFDHTYMDEHVRISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLF----VEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENY-VAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECLLWSGHRRQD-----------VHLTNVAVQKTSP----DYHPKKGCKWTLQRFRQYL-ASKHGPEAVETLFRDIDNIFVKSLQSVQKVII-------------SDKHCFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDM</Hsp_qseq>
+      <Hsp_hseq>GFMKTPDEDETSNLIWCDSAVQQEKISE--LQNYQRINHFPGMGEICRKDFLARNMTKMIKS--------RPLDYTFVPRTWIFPAEYTQFQNYVKELKKKRKQKTFIVKPANGAMGHGISLIR-----------------NGDKLPSQDHLIVQEYIEKPFLMEGYKFDLRIYILVTSCDPLKIFLYHDGLVRMGTEKYIPPNESNLTQLYMHLTNYSVNKHNEHFERDETENKGSKRSIKWFTEFLQANQHD---VAKFWSDISELVVKTLIVAEPHVLHAYRMCRPGQPPGSESVCFEVLGFDILLDRKLKPWLLQINRAPSFGTDQKIDYDVKRGVLLNALKLLNI</Hsp_hseq>
+      <Hsp_midline>G+++  DE E  +  WCD +  +E      +  + RI+HF    E+ RK+++ +N+ +  K               F P+T+  P EY  F     E  +K    T+I+KP   + G GI L R                   D +P +++ + Q YIE P+L+ G KFDLR+Y+LV S       ++ + L+  G  +             +HLTN +V K +     D    KG K +++ F ++L A++H    V   + DI  + VK+L   +  ++             S+  CFE+ G+DIL+D+ LKPWLL++N +PS     + DY++K  +L + L ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>pdb|5VLQ|A</Hit_id>
+  <Hit_def>Chain A, LOC100158544 protein [Xenopus tropicalis] &gt;pdb|5VLQ|B Chain B, LOC100158544 protein [Xenopus tropicalis]</Hit_def>
+  <Hit_accession>5VLQ_A</Hit_accession>
+  <Hit_len>589</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>103.99</Hsp_bit-score>
+      <Hsp_score>258</Hsp_score>
+      <Hsp_evalue>2.91186e-23</Hsp_evalue>
+      <Hsp_query-from>164</Hsp_query-from>
+      <Hsp_query-to>388</Hsp_query-to>
+      <Hsp_hit-from>351</Hsp_hit-from>
+      <Hsp_hit-to>587</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>28</Hsp_gaps>
+      <Hsp_align-len>245</Hsp_align-len>
+      <Hsp_qseq>WIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLIGGRKFDLRVYVLVMS-------VFAECLLWSGHR-------RQDVHLTNVAVQK---TSPDYHP--KKGCKWTLQRFRQYLASKHGPEAVET-LFRDIDNIFVKSLQSVQKVIISDKHCFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHVVDMEARLTGREKRVGGFDLMW</Hsp_qseq>
+      <Hsp_hseq>WIVKPGAKSRGRGIICMDRLEEIL------KLVDCDPMIVKDGKWVVQKYIERPLLIFGTKFDVRQWFLVTDWNPLTIWFYKECYVRFSSQPFSLENLDTSIHLCNNSIQKHYENSQSRHPLVPTDNMWSSRQLQVHLHKLGAPHAWEAVIVPGMKAAIIHAMQSAQDIVEYRKSSFELYGADFMFGENFHPWLIQINASPTMAASTTVTSRLCAEVQEDTLRIV-LDRKL-DRNCDIGAFELIY</Hsp_hseq>
+      <Hsp_midline>WI+KP A+S+G+GI    RL++I+      +  D     +    +V Q+YIE P LI G KFD+R + LV          + EC +    +          +HL N ++QK    S   HP       W+ ++ + +L     P A E  +   +    + ++QS Q ++   K  FELYG D +  ++  PWL+++NASP++ AS+     L   + EDTL +V ++ +L  R   +G F+L++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>pdb|8CLG|F</Hit_id>
+  <Hit_def>Chain F, Tubulin-Tyrosine Ligase [synthetic construct]</Hit_def>
+  <Hit_accession>8CLG_F</Hit_accession>
+  <Hit_len>351</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>86.6557</Hsp_bit-score>
+      <Hsp_score>213</Hsp_score>
+      <Hsp_evalue>4.8109e-18</Hsp_evalue>
+      <Hsp_query-from>98</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>62</Hsp_hit-from>
+      <Hsp_hit-to>318</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>75</Hsp_identity>
+      <Hsp_positive>132</Hsp_positive>
+      <Hsp_gaps>51</Hsp_gaps>
+      <Hsp_align-len>278</Hsp_align-len>
+      <Hsp_qseq>ISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTF-----EMPCEYHLFVEEFRKN----PGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>VNYYRGADKLCRKASLVKLIKTSPELSE---------SCTWFPESYVIYPTNLTDEREVFLAAYNRRREGREGNVWIAKSSAGAKGEGILISSEASELLDF------IDEQG-----QVHVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>++++R   +L RK  +VK +K   +  E          C +FP+++      +  E  +F+  + +      G  WI K  A ++G+GI +     +++D+       D+Q      + +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>pdb|8ASN|F</Hit_id>
+  <Hit_def>Chain F, Tubulin--tyrosine ligase [Homo sapiens] &gt;pdb|8ASN|G Chain G, Tubulin--tyrosine ligase [Homo sapiens] &gt;pdb|8ASN|H Chain H, Tubulin--tyrosine ligase [Homo sapiens] &gt;pdb|8ASN|I Chain I, Tubulin--tyrosine ligase [Homo sapiens]</Hit_def>
+  <Hit_accession>8ASN_F</Hit_accession>
+  <Hit_len>383</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>85.1149</Hsp_bit-score>
+      <Hsp_score>209</Hsp_score>
+      <Hsp_evalue>2.23827e-17</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>64</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLV-----MSVFAECLLWSGHRRQDV--------HLTNVAVQKTSPDYHPK--KGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF------IDNQG-----QVHVIQKYLEHPLLLEPGHRKFDIRSWVLVDHQYNIYLYREGVLRTASEPYHVDNFQDKTCHLTNHCIQKEYSKNYGKYEEGNEMFFKEFNQYLTSALNITLESSILLQIKHIIRNCLLSVEPAI-STKHLPYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+       D+Q      + +V Q+Y+E+P L+  G RKFD+R +VLV     + ++ E +L +      V        HLTN  +QK     + K  +G +   + F QYL S        ++   I +I    L SV+  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>pdb|8CLH|F</Hit_id>
+  <Hit_def>Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8WMO|F Chain F, Tubulin--tyrosine ligase [Gallus gallus]</Hit_def>
+  <Hit_accession>8CLH_F</Hit_accession>
+  <Hit_len>381</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.4387e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>pdb|7CBZ|F</Hit_id>
+  <Hit_def>Chain F, Tubulin tyrosine ligase [Gallus gallus]</Hit_def>
+  <Hit_accession>7CBZ_F</Hit_accession>
+  <Hit_len>383</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.50104e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>pdb|6GZE|F</Hit_id>
+  <Hit_def>Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7E4P|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|7E4Q|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7E4R|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7E4Y|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8JJB|F Chain F, TTL [Gallus gallus] &gt;pdb|8JJC|F Chain F, TTL [Gallus gallus] &gt;pdb|8WD0|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8WMU|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YEM|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YER|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YEU|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YTX|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YU9|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|8YUA|F Chain F, Tubulin--tyrosine ligase [Gallus gallus]</Hit_def>
+  <Hit_accession>6GZE_F</Hit_accession>
+  <Hit_len>380</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.50924e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>pdb|6I5C|F</Hit_id>
+  <Hit_def>Chain F, TUBULIN-TYROSINE LIGASE [Gallus gallus]</Hit_def>
+  <Hit_accession>6I5C_F</Hit_accession>
+  <Hit_len>379</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.58319e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>pdb|5JCB|F</Hit_id>
+  <Hit_def>Chain F, Tubulin-Tyrosine Ligase [Gallus gallus]</Hit_def>
+  <Hit_accession>5JCB_F</Hit_accession>
+  <Hit_len>388</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.61428e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>pdb|5GON|F</Hit_id>
+  <Hit_def>Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5XAF|F Chain F, TTL Protein [Gallus gallus] &gt;pdb|5XAG|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5Z4P|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6S9E|F Chain F, Tubulin Tyrosine ligase [Gallus gallus] &gt;pdb|7CPD|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CPQ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7JFR|F Chain F, Uncharacterized protein [Gallus gallus]</Hit_def>
+  <Hit_accession>5GON_F</Hit_accession>
+  <Hit_len>378</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.64546e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>pdb|4I4T|F</Hit_id>
+  <Hit_def>Chain F, Tubulin Tyrosine ligase, TTL [Gallus gallus] &gt;pdb|4I50|F Chain F, Tubulin Tyrosine Ligase, TTL [Gallus gallus] &gt;pdb|4I55|F Chain F, Tubulin tyrosine ligase, TTL [Gallus gallus] &gt;pdb|4IHJ|F Chain F, TUBULIN TYROSINE LIGASE, TTL [Gallus gallus] &gt;pdb|4IIJ|F Chain F, Tubulin tyrosine ligase, TTL [Gallus gallus] &gt;pdb|4O2A|F Chain F, TUBULIN-TYROSINE LIGASE [Gallus gallus] &gt;pdb|4O2B|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4O4H|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4O4I|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4O4J|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4O4L|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4TUY|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|4TV8|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|4TV9|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|4YJ2|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4YJ3|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|4ZHQ|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|4ZI7|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|4ZOL|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|5BMV|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5C8Y|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5CA0|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5CA1|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5CB4|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5EZY|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5FNV|F Chain F, TUBULIN TYROSINE LIGASE [Sus scrofa] &gt;pdb|5H74|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5H7O|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5IYZ|F Chain F, TUBULIN-TYROSINE LIGASE [Gallus gallus] &gt;pdb|5J2T|F Chain F, TUBULIN-TYROSINE LIGASE [Gallus gallus] &gt;pdb|5J2U|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|5JH7|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|5JQG|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5JVD|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|5KX5|F Chain F, TTL protein [Gallus gallus] &gt;pdb|5LA6|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5LOV|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|5LP6|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5LXS|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5LXT|F Chain F, TUBULIN-TYROSINE LIGASE [Gallus gallus] &gt;pdb|5LYJ|F Chain F, Tubulin-tyrosine ligase [Gallus gallus] &gt;pdb|5M7E|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5M7G|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5M8D|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5M8G|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5MF4|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5NFZ|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5NG1|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5NJH|F Chain F, tubulin tyrosine ligase TTL [Gallus gallus] &gt;pdb|5O7A|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5OSK|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5OV7|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5S4L|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4M|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4N|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4O|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4P|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4Q|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4R|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4S|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4T|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4U|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4V|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4W|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4X|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4Y|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S4Z|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S50|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S51|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S52|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S53|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S54|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S55|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S56|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S57|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S58|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S59|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5A|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5B|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5C|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5D|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5E|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5F|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5G|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5H|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5I|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5J|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5K|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5L|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5M|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5N|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5O|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5P|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5Q|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5R|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5S|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5T|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5U|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5V|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5W|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5X|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5Y|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S5Z|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S60|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S61|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S62|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S63|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S64|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S65|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S66|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5S67|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB3|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB4|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB5|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB6|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB7|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB8|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SB9|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SBA|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SBB|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SBC|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SBD|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5SBE|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|5XHC|F Chain F, TUBULIN TYROSINE LIGASE [Gallus gallus] &gt;pdb|5XI5|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XI7|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XIW|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XKE|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5XKF|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XKG|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XKH|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5XLT|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5XLZ|F Chain F, Tubulin Tyrosine ligase [Gallus gallus] &gt;pdb|5XP3|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|5YL2|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5YL4|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5YLJ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5YLS|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5YZ3|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|5Z4U|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|5ZXH|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6AGK|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6BR1|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6BRF|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6BRY|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6BS2|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6D88|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6EG5|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6F7C|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6FII|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6FJF|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6FJM|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6FKJ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6FKL|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6GF3|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6GJ4|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6HX8|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6JCJ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6K9V|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6KNZ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6KPP|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6LSM|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6LSN|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|6N47|F Chain F, Uncharacterized protein [Gallus gallus] &gt;pdb|6NNG|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6O5M|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6O5N|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6O61|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6PC4|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6QQN|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6QTN|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6SES|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6X1C|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6X1E|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6X1F|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|6Y4M|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6Y4N|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|6Y6D|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|7AU5|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|7CDA|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CE6|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CE8|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CEK|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CLD|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CNM|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CNN|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7CNO|G Chain G, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DAD|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DAE|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DAF|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DB9|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DBA|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DBB|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DBC|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DBD|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7DP8|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7E4Z|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7EMJ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7EN3|F Chain F, tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7EXC|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7L05|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|7LZ7|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|7LZ8|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|7OGN|F Chain F, Tubulin-Tyrosine Ligase [Gallus gallus] &gt;pdb|7VMG|F Chain F, TTL [Gallus gallus] &gt;pdb|7VMJ|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7VMK|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|7XQX|F Chain F, TTL [Gallus gallus] &gt;pdb|7XQY|F Chain F, TTL [Gallus gallus] &gt;pdb|7XR0|F Chain F, TTL [Gallus gallus] &gt;pdb|7XR1|F Chain F, TTL [Gallus gallus] &gt;pdb|7Z2N|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|7Z2P|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|7Z7D|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|7ZX2|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|7ZYW|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8A0L|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8A9T|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8A9Z|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8AHM|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8B7A|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8B7B|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8B7C|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8BDE|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8BDF|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8BDG|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8C0F|F Chain F, Tubulin beta-2B chain [Gallus gallus] &gt;pdb|8CLD|F Chain F, Tubulin tyrosine ligase [Pavo cristatus] &gt;pdb|8DIQ|F Chain F, Tubulin Tyrosine Ligase [Gallus gallus] &gt;pdb|8HUH|F Chain F, TTL [Gallus gallus] &gt;pdb|8R67|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|8R6O|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|9FYD|F Chain F, Tubulin tyrosine ligase [Gallus gallus] &gt;pdb|9IM5|F Chain F, Tubulin--tyrosine ligase [Gallus gallus] &gt;pdb|9IMO|F Chain F, Tubulin--tyrosine ligase [Gallus gallus]</Hit_def>
+  <Hit_accession>4I4T_F</Hit_accession>
+  <Hit_len>384</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>82.4185</Hsp_bit-score>
+      <Hsp_score>202</Hsp_score>
+      <Hsp_evalue>1.72017e-16</Hsp_evalue>
+      <Hsp_query-from>161</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>144</Hsp_hit-from>
+      <Hsp_hit-to>337</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>61</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>33</Hsp_gaps>
+      <Hsp_align-len>206</Hsp_align-len>
+      <Hsp_qseq>GITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>GNVWIAKSSAGAKGEGILISSEASELLDF-------IDEQGQV----HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSKNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>G  WI K  A ++G+GI +     +++D+        D++  +    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK  S +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>pdb|3TIG|A</Hit_id>
+  <Hit_def>Chain A, Ttl protein [Xenopus tropicalis] &gt;pdb|3TII|A Chain A, Ttl protein [Xenopus tropicalis] &gt;pdb|3TII|B Chain B, Ttl protein [Xenopus tropicalis] &gt;pdb|3TIN|A Chain A, Ttl protein [Xenopus tropicalis]</Hit_def>
+  <Hit_accession>3TIG_A</Hit_accession>
+  <Hit_len>380</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>81.2629</Hsp_bit-score>
+      <Hsp_score>199</Hsp_score>
+      <Hsp_evalue>3.8979e-16</Hsp_evalue>
+      <Hsp_query-from>154</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>132</Hsp_hit-from>
+      <Hsp_hit-to>340</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>65</Hsp_identity>
+      <Hsp_positive>112</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>220</Hsp_align-len>
+      <Hsp_qseq>EEFRKN--------PGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLV-----MSVFAECLL------WSGHRRQDV--HLTNVAVQKT-SPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDK---HCFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>EEFRSSFNKKKENEEGNVWIAKSSSGAKGEGILISSDATELLDF------IDNQG-----QVHVIQKYLESPLLLEPGHRKFDIRSWVLVDNQYNIYLYREGVLRTSSEPYSDTNFQDMTSHLTNHCIQKEHSKNYGRYEEGNEMFFEEFNQYLVTSLNINLENSILCQIKEIIRVCLSCLEPAISTKYLPYHSFQLFGFDFMVDKNLKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>EEFR +         G  WI K  + ++G+GI +     +++D+       D+Q      + +V Q+Y+E+P L+  G RKFD+R +VLV     + ++ E +L      +S    QD+  HLTN  +QK  S +Y   ++G +   + F QYL +        ++   I  I    L  ++  I +     H F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>pdb|8CLE|F</Hit_id>
+  <Hit_def>Chain F, Tubulin-Tyrosine Ligase [synthetic construct]</Hit_def>
+  <Hit_accession>8CLE_F</Hit_accession>
+  <Hit_len>331</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>77.7962</Hsp_bit-score>
+      <Hsp_score>190</Hsp_score>
+      <Hsp_evalue>3.63965e-15</Hsp_evalue>
+      <Hsp_query-from>98</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>62</Hsp_hit-from>
+      <Hsp_hit-to>297</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>56</Hsp_gaps>
+      <Hsp_align-len>270</Hsp_align-len>
+      <Hsp_qseq>ISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEM-PC--EYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR-------------QDVHLTNVAVQKTSPDYHPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>VNYYRGADKLCRKASLVKLIKTSPELSE---------SCTWFPESYVIYPTTDEREVFLAAY--NRGNVWI---------AGILISSEASELLDF------IDEQG-----QVHVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSANFQDKTCHLTNHCIQKEYSRY--EEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>++++R   +L RK  +VK +K   +  E          C +FP+++ + P   E  +F+  +  N G  WI          GI +     +++D+       D+Q      + +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R             +  HLTN  +QK    Y  ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>pdb|8CLB|F</Hit_id>
+  <Hit_def>Chain F, Tubulin-Tyrosine Ligase [synthetic construct] &gt;pdb|8CLF|F Chain F, Tubulin-Tyrosine Ligase [synthetic construct]</Hit_def>
+  <Hit_accession>8CLB_F</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>75.485</Hsp_bit-score>
+      <Hsp_score>184</Hsp_score>
+      <Hsp_evalue>2.05347e-14</Hsp_evalue>
+      <Hsp_query-from>98</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>62</Hsp_hit-from>
+      <Hsp_hit-to>289</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>70</Hsp_identity>
+      <Hsp_positive>120</Hsp_positive>
+      <Hsp_gaps>58</Hsp_gaps>
+      <Hsp_align-len>267</Hsp_align-len>
+      <Hsp_qseq>ISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEM-PC-EYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR----------QDVHLTNVAVQKTSPDY-HPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>VNYYRGADKLCRKASLVKLIKTSPELSE---------SCTWFPESYVIYPTDEREVFLAAYNGN---VWIAKSISSEASE-------LLDFIV-------------------HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSADKTCHLTNHCIQKEYSNYGRYEEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>++++R   +L RK  +VK +K   +  E          C +FP+++ + P  E  +F+  +  N    WI K ++    +       L D +                    +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R          +  HLTN  +QK   +Y   ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>pdb|8CLC|F</Hit_id>
+  <Hit_def>Chain F, Tubulin-Tyrosine Ligase [synthetic construct]</Hit_def>
+  <Hit_accession>8CLC_F</Hit_accession>
+  <Hit_len>332</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>72.0182</Hsp_bit-score>
+      <Hsp_score>175</Hsp_score>
+      <Hsp_evalue>2.88627e-13</Hsp_evalue>
+      <Hsp_query-from>98</Hsp_query-from>
+      <Hsp_query-to>345</Hsp_query-to>
+      <Hsp_hit-from>62</Hsp_hit-from>
+      <Hsp_hit-to>297</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>70</Hsp_identity>
+      <Hsp_positive>119</Hsp_positive>
+      <Hsp_gaps>56</Hsp_gaps>
+      <Hsp_align-len>270</Hsp_align-len>
+      <Hsp_qseq>ISHFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEM-PC-EYHLFVEEFRKN----PGITWIMKPVARSQGKGIFLFRRLKDIVDWRKDTRSSDDQKDDIPVENYVAQRYIENPYLI--GGRKFDLRVYVLVMSVFAECLLWSGHRR----------QDVHLTNVAVQKTSPDYHPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKH----CFELYGYDILIDQDLKPWLLEVNASPS</Hsp_qseq>
+      <Hsp_hseq>VNYYRGADKLCRKASLVKLIKTSPELSE---------SCTWFPESYVIYPTDEREVFLAAYNRRREGREGNVWIAKSSAGAISSEA---SELLDFIDEQGQV--------------HVIQKYLEKPLLLEPGHRKFDIRSWVLVDHLYNIYLYREGVLRTSSEPYNSADKTCHLTNHCIQY-------EEGNEMFFEEFNQYLMDALNTTLENSILLQIKHIIRSCLMCIEPAI-STKHLHYQSFQLFGFDFMVDEELKVWLIEVNGAPA</Hsp_hseq>
+      <Hsp_midline>++++R   +L RK  +VK +K   +  E          C +FP+++ + P  E  +F+  + +      G  WI K  A +          L D +D +                 +V Q+Y+E P L+  G RKFD+R +VLV  ++   L   G  R          +  HLTN  +Q        ++G +   + F QYL          ++   I +I    L  ++  I S KH     F+L+G+D ++D++LK WL+EVN +P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>pdb|6Y3Z|P</Hit_id>
+  <Hit_def>Chain P, Probable tubulin--tyrosine ligase PBY1 [Saccharomyces cerevisiae S288C]</Hit_def>
+  <Hit_accession>6Y3Z_P</Hit_accession>
+  <Hit_len>429</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>61.2326</Hsp_bit-score>
+      <Hsp_score>147</Hsp_score>
+      <Hsp_evalue>1.63154e-09</Hsp_evalue>
+      <Hsp_query-from>100</Hsp_query-from>
+      <Hsp_query-to>365</Hsp_query-to>
+      <Hsp_hit-from>93</Hsp_hit-from>
+      <Hsp_hit-to>395</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>129</Hsp_positive>
+      <Hsp_gaps>55</Hsp_gaps>
+      <Hsp_align-len>312</Hsp_align-len>
+      <Hsp_qseq>HFRNHYELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFRRLKDIV---------DWRKDTRSSDDQKDDIPVE-------------NYVAQRYIENPYLIGG---RKFDLRVYVL------------VMSVFA-------ECLLWSGHRRQDV--HLTNVAVQKTSPDYHPKKGCKWTLQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKHCFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTL</Hsp_qseq>
+      <Hsp_hseq>HFLSH---TIQTYTAKNPESILKKAYLESFTIDLDYAEFLDDALDENWELRQELENESQDKW--WIVKPSMSDKGQGIRVFKTIEDLQAIFDSFDDEDSEAEESGNDDDADDVNGEFMDNNKVNISQLRHFIIQEYLTNPLLLASMDNRKFHIRCYVVCRGDLQVFVYDRMLALFAAKPFVPLDPYAYSVTDLKDLECHLTNTCLQSKKKD---KDSSVLEFDSIEE-IPNERKSNIKEQIHSITNDVFLAAVNVNRLNFQPLPNAFETYGVDFLIDSNYEVKLLEINAFPDFKQTGKDLKNLIDELFDDTV</Hsp_hseq>
+      <Hsp_midline>HF +H   T + Y  KN +   K+   E+  ++    +F     +   E    +E   ++    WI+KP    +G+GI +F+ ++D+          D   +   +DD  DD+  E             +++ Q Y+ NP L+     RKF +R YV+            ++++FA       +   +S    +D+  HLTN  +Q    D   K           + + ++      E +    +++F+ ++   +       + FE YG D LID + +  LLE+NA P    + ++   L   L +DT+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>pdb|6Y3P|A</Hit_id>
+  <Hit_def>Chain A, KLLA0B12012p [Kluyveromyces lactis NRRL Y-1140]</Hit_def>
+  <Hit_accession>6Y3P_A</Hit_accession>
+  <Hit_len>402</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.9138</Hsp_bit-score>
+      <Hsp_score>128</Hsp_score>
+      <Hsp_evalue>3.35843e-07</Hsp_evalue>
+      <Hsp_query-from>97</Hsp_query-from>
+      <Hsp_query-to>367</Hsp_query-to>
+      <Hsp_hit-from>77</Hsp_hit-from>
+      <Hsp_hit-to>373</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>74</Hsp_identity>
+      <Hsp_positive>128</Hsp_positive>
+      <Hsp_gaps>50</Hsp_gaps>
+      <Hsp_align-len>309</Hsp_align-len>
+      <Hsp_qseq>RISHFRNHY-ELTRKNYMVKNLKRFRKQLEREAGKLEAAKCDFFPKTFEMPCEYHLFVEEFRKNPGITWIMKPVARSQGKGIFLFR---RLKDIVD-------WRKDTRSSDDQKDDIPVENYVAQRYIENPYLIG---GRKFDLRVYVL------------VMSVFAECLLWSGHRRQDV--------HLTNVAVQKTSPDYHPKKGCKWT----LQRFRQYLASKHGPEAVETLFRDIDNIFVKSLQSVQKVIISDKHCFELYGYDILIDQDLKPWLLEVNASPSLTASSQEDYELKTCLLEDTLHV</Hsp_qseq>
+      <Hsp_hseq>RKAIIRKHYLSHTIHSYVVKNRESILNRAFLESFNIDVDYAEFLDDALDENWELRQELESKEK----WWILKPSMSDKGQGIRIFKTIEQLQAIFDSFEEDETDDEDTETNTNKVATSQLRHFIVQEYLHNPLLLSEAHGRKFHIRCYVTCSGDLQVFVYDRMLALFAPNKFVPPTEEYDVLDIEQLACHLTNTCLQ-TDDDIKSNSVIEFDALKDIPSHRREEIRTQIHEAVSELFKAAVNVDRLNFRPL-------KNSLETFGFDFLVDSDYQVKLLEVNAFPDFKQTGDDLKNLIDELFDDVVSI</Hsp_hseq>
+      <Hsp_midline>R +  R HY   T  +Y+VKN +    +   E+  ++    +F     +   E    +E   K     WI+KP    +G+GI +F+   +L+ I D         +DT ++ ++     + +++ Q Y+ NP L+    GRKF +R YV             ++++FA           DV        HLTN  +Q T  D       ++     +   R+        EAV  LF+   N+   + + +       K+  E +G+D L+D D +  LLEVNA P    +  +   L   L +D + +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>169574</Statistics_db-num>
+      <Statistics_db-len>48189235</Statistics_db-len>
+      <Statistics_hsp-len>110</Statistics_hsp-len>
+      <Statistics_eff-space>9717375255</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+
